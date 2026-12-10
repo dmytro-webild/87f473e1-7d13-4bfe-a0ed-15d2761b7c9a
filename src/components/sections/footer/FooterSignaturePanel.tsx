@@ -56,8 +56,8 @@ export default function FooterSignaturePanel({
   title = "TEST IT.",
   titleAccent = "TRUST IT.",
   signaturePath = SIGNATURE_PATH,
-  imageSrc = "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg",
-  imageAlt = "World science day research composition",
+  imageSrc = "https://img.b2bpic.net/free-photo/medical-researcher-dripping-blood-into-test-tube-from-micropipette-doctor-working-with-various-bacteria-tissue-pharmaceutical-research-antibiotics-against-covid19_482257-8834.jpg",
+  imageAlt = "Medical researcher dripping blood into a test tube from a micropipette. Doctor working with various bacteria and tissue,",
   pagesLabel = "Services",
   pages = [
     { text: "Laboratory testing", href: "#product" },
