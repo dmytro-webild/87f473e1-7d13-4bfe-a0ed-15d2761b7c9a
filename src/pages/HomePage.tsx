@@ -19,8 +19,8 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroPortraitHelmetZoom" data-webild-section-id="HeroPortraitHelmetZoom-1" data-section="hero">
         <HeroPortraitHelmetZoom
           title="WASI CHEMISTRY"
-          imageSrc="https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg"
-          imageAlt="Laboratory glassware holding red chemical solutions"
+          imageSrc="https://img.b2bpic.net/free-photo/horizontal-science-banner-with-glass-containers_23-2149495024.jpg"
+          imageAlt="Horizontal science banner with glass containers"
           card={{
             label: "NOW TESTING",
             title: "SAMPLE INTAKE OPEN",
@@ -137,8 +137,8 @@ export default function HomePage() {
             },
             {
               title: "pH and conductivity",
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-green-liquid-assortment_23-2149481744.jpg",
-              imageAlt: "Laboratory pH and conductivity testing setup"
+              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-arrangement_23-2149132652.jpg",
+              imageAlt: "Still life world science day arrangement"
             },
             {
               title: "Titration",
@@ -244,13 +244,13 @@ export default function HomePage() {
               href: "https://instagram.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-red-liquid-assortment_23-2149481741.jpg",
-              imageAlt: "Laboratory glassware with red liquid",
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-test-tubes-medical-glassware-filtered-image-proce_1232-3501.jpg",
+              imageAlt: "laboratory test tubes,medical glassware . ( Filtered image proce",
               href: "https://linkedin.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg",
-              imageAlt: "View of laboratory test tube samples",
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744714.jpg",
+              imageAlt: "Laboratory supplies for medical work",
               href: "https://whatsapp.com"
             },
             {
