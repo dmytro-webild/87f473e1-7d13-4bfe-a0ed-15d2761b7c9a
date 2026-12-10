@@ -47,8 +47,8 @@ export default function Layout() {
               imageAlt: "Chemical Reaction with Dry Ice and Red Liquid in Laboratory Jar"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/race-car-rear-1600.webp",
-              imageAlt: "fume hood acid digestion equipment in chemical lab"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-diverse-women-together_23-2151682128.jpg",
+              imageAlt: "Portrait of diverse women together"
             }
           ]}
           note="Send a sample to Nairobi lab"
