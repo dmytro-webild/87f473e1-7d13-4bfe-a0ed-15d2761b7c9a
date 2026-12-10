@@ -51,13 +51,13 @@ export default function SocialFeedFan({
   title = "Follow Wasi",
   titleAccent = "Chemistry",
   items = [
-    { imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg", imageAlt: "Laboratory samples arrangement", href: "https://linkedin.com" },
-    { imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg", imageAlt: "World science day research composition", href: "https://linkedin.com" },
-    { imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg", imageAlt: "Top view world science day arrangement", href: "https://instagram.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg?_wi=2", imageAlt: "Laboratory samples arrangement", href: "https://linkedin.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg?_wi=2", imageAlt: "World science day research composition", href: "https://linkedin.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg?_wi=2", imageAlt: "Top view world science day arrangement", href: "https://instagram.com" },
     { imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg", imageAlt: "Lab glassware with blue and red liquid arrangement", href: "https://instagram.com" },
     { imageSrc: "https://img.b2bpic.net/free-photo/chemical-reaction-with-dry-ice-red-liquid-laboratory-jar_1308-189136.jpg", imageAlt: "Chemical reaction with dry ice and red liquid", href: "https://linkedin.com" },
     { imageSrc: "https://img.b2bpic.net/free-photo/still-life-arrangement-test-tubes_23-2149132609.jpg", imageAlt: "Still life arrangement of test tubes", href: "https://whatsapp.com" },
-    { imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg", imageAlt: "Chemistry flasks row with colorful liquids", href: "https://whatsapp.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=3", imageAlt: "Chemistry flasks row with colorful liquids", href: "https://whatsapp.com" },
   ],
   description = "Follow Wasi Chemistry on social media and messaging",
   links = [
