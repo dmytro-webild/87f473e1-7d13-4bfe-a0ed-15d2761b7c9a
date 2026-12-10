@@ -46,10 +46,10 @@ export default function NavbarStackedWordmark({
     { text: "Testing intake", href: "#metrics" },
   ],
   images = [
-    { imageSrc: "photo://chemist working with laboratory glassware and red liquid solution", imageAlt: "Chemist in lab" },
-    { imageSrc: "photo://analytical chemistry laboratory instruments", imageAlt: "Analytical instruments" },
-    { imageSrc: "photo://glass beaker with red chemical liquid", imageAlt: "Glass beaker sample" },
-    { imageSrc: "photo://fume hood acid digestion equipment in chemical lab", imageAlt: "Fume hood testing" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/front-view-male-chemist-white-medical-suit-with-mask-holding-solution-white-space_140725-84368.jpg", imageAlt: "Front view male chemist in white medical suit and with mask holding solution on white space" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-green-liquid-assortment_23-2149481744.jpg", imageAlt: "Laboratory glassware with green liquid assortment" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-red-liquid-assortment_23-2149481741.jpg", imageAlt: "Laboratory glassware with red liquid assortment" },
+    { imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/helmet-portrait-1600.webp", imageAlt: "fume hood acid digestion equipment in chemical lab" },
   ],
   note = "Send a sample to Nairobi lab",
   socials = [
