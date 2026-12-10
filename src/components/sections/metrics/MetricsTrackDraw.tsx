@@ -22,15 +22,15 @@ const smooth = (a: number, b: number, v: number) => {
 };
 
 export default function MetricsTrackDraw({
-  label = "Next race · Round 13",
-  title = "Spa",
-  titleAccent = "Francorchamps",
+  label = "NOW TESTING · SAMPLE INTAKE OPEN",
+  title = "NAIROBI",
+  titleAccent = "LAB",
   trackPath = SPA_TRACK,
-  counter = { label: "Distance", to: 7.004, decimals: 3, suffix: "km" },
+  counter = { label: "Turnaround", to: 24, decimals: 0, suffix: "h" },
   items = [
-    { label: "Turns", value: "19" },
-    { label: "Race laps", value: "44" },
-    { label: "Lap record", value: "1:46.286" },
+    { label: "Services", value: "6" },
+    { label: "Sectors", value: "6" },
+    { label: "Accuracy", value: "99.9%" },
   ],
   className = "",
 }: MetricsTrackDrawProps) {

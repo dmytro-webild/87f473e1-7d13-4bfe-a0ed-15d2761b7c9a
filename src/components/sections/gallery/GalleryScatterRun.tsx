@@ -15,11 +15,11 @@ type GalleryScatterRunProps = {
   label?: string;
   title?: string;
   titleAccent?: string;
+  description?: string;
   primaryButton?: Button;
   className?: string;
 };
 
-const BUCKET = "https://storage.googleapis.com/webild/default/templates/racing-driver";
 const SLOTS = [
   { x: 6, y: 12, w: 16, speed: 0.03, duo: false },
   { x: 17, y: 58, w: 15, speed: -0.02, duo: true },
@@ -51,20 +51,21 @@ const clip = {
 
 export default function GalleryScatterRun({
   items = [
-    { title: "Paddock", imageSrc: `${BUCKET}/paddock-walk-1600.webp`, imageAlt: "Driver walking through the paddock" },
-    { title: "Gala night", imageSrc: `${BUCKET}/gala-tuxedo-1600.webp`, imageAlt: "Driver in a tuxedo" },
-    { title: "Pit wall", imageSrc: `${BUCKET}/pit-wall-race-suit-1600.webp`, imageAlt: "Driver on the pit wall in his race suit" },
-    { title: "Editorial", imageSrc: `${BUCKET}/leather-coat-editorial-1600.webp`, imageAlt: "Driver in a leather coat" },
-    { title: "Maranello", imageSrc: `${BUCKET}/team-garage-1600.webp`, imageAlt: "Driver in the team garage" },
-    { title: "Training", imageSrc: `${BUCKET}/training-session-1600.webp`, imageAlt: "Driver training" },
+    { title: "Weighing and moisture", imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp", imageAlt: "analytical balance laboratory scale sample weighing" },
+    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/lab-doctor-performing-medical-exam-urine_23-2149371988.jpg", imageAlt: "Lab doctor performing medical exam of urine" },
+    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/front-view-young-female-chemist-white-suit-front-table-working-with-colorful-solutions_140725-19334.jpg", imageAlt: "Front view of young female chemist in white suit in front of table working with colorful solutions" },
+    { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg", imageAlt: "View of laboratory test tube samples" },
+    { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/portrait-diverse-women-together_23-2151682128.jpg", imageAlt: "Portrait of diverse women together" },
+    { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/closeup-specialist-researcher-putting-solution-transparent-test-tubes-working-vaccine-development-microbiological-experiment-microbiology-laboratory-with-medical-equipment_482257-29923.jpg", imageAlt: "Closeup of specialist researcher putting solution in transparent test tubes working at vaccine development during microb" },
   ],
-  quote = ["Still I rise.", "Every season, every race,", "a little further."],
-  quoteAccents = ["rise", "season", "further"],
+  quote = ["Test it. Trust it.", "Every sample, every batch,", "a clear answer."],
+  quoteAccents = ["Trust", "sample", "answer"],
   signaturePath = SIGNATURE_PATH,
-  label = "Off track",
+  label = "THE BENCH",
   title = "More from",
-  titleAccent = "Lewis",
-  primaryButton = { text: "View off track", href: "#footer" },
+  titleAccent = "Wasi",
+  description = "Our applied research focuses on practical chemistry innovations: nitrogen fertiliser from blood, heavy metals screening in turmeric, EDTA chelates formulation, and adjuvants for flower farms in Naivasha.",
+  primaryButton = { text: "Our research", href: "#social" },
   className = "",
 }: GalleryScatterRunProps) {
   const reduce = useReducedMotion();
@@ -170,6 +171,11 @@ export default function GalleryScatterRun({
               <h2 className="mt-[0.6rem] text-[clamp(2.5rem,5vw,5.375rem)] leading-[0.9]">
                 <div className="inline">{title}</div> {titleAccent && <strong className="font-[family-name:var(--font-serif)] font-normal text-accent">{titleAccent}</strong>}
               </h2>
+              {description && (
+                <p className="mt-3 max-w-[24rem] text-[length:var(--text-small)] leading-[1.6] text-foreground/70">
+                  {description}
+                </p>
+              )}
               {primaryButton && (
                 <a href={primaryButton.href} className="btn-secondary mt-[1.4rem] !h-[46px] !gap-[14px] !pl-[22px]">
                   <p className="btn-label">{primaryButton.text}</p>

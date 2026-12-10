@@ -14,7 +14,9 @@ type LoaderHelmetFillProps = {
 
 const spring = (stiffness: number, damping: number, delay = 0) => ({ type: "spring" as const, stiffness, damping, mass: 1, delay, restDelta: 0.001 });
 
-export default function LoaderHelmetFill({ brand = "Lewis Hamilton", maskSrc = "https://storage.googleapis.com/webild/default/templates/racing-driver/helmet-mask.png", maxWait = 8, onComplete }: LoaderHelmetFillProps) {
+const FLASK_MASK = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 120'%3E%3Cpath d='M 38 4 H 62 V 46 A 34 34 0 1 1 38 46 Z' fill='black'/%3E%3C/svg%3E";
+
+export default function LoaderHelmetFill({ brand = "WASI CHEMISTRY SOLUTIONS", maskSrc = FLASK_MASK, maxWait = 8, onComplete }: LoaderHelmetFillProps) {
   const reduce = useReducedMotion();
   const [playing] = useState(() => {
     if (typeof window === "undefined" || introSignal.isRevealed()) return false;

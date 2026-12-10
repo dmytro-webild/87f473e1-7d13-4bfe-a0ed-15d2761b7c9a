@@ -62,7 +62,7 @@ const Row = ({ items, back, shift, className }: { items: string[]; back?: boolea
 };
 
 export default function HeroPortraitHelmetZoom({
-  title = "Lewis Hamilton",
+  title = "WASI CHEMISTRY",
   maps = {
     diffuse: `${BUCKET}/person-diffuse.webp`,
     depth: `${BUCKET}/person-depth.webp`,
@@ -73,11 +73,11 @@ export default function HeroPortraitHelmetZoom({
   noiseSrc = `${BUCKET}/noise.webp`,
   environmentSrc = `${BUCKET}/studio-light.hdr`,
   imageSrc = `${BUCKET}/driver-portrait-1600.webp`,
-  imageAlt = "Driver portrait",
-  card = { label: "Next race", title: "Belgian GP", number: "44", lines: ["Scuderia Ferrari", "since 2025"], mapSrc: `${BUCKET}/circuit-spa.webp`, mapAlt: "Spa-Francorchamps circuit layout" },
-  rowTop = ["Still I rise"],
-  rowBottom = ["Seven-time world champion", "Scuderia Ferrari HP"],
-  caption = "Message from Lewis",
+  imageAlt = "Laboratory glassware holding red liquid",
+  card = { label: "NOW TESTING", title: "SAMPLE INTAKE OPEN", number: "WCS", lines: ["NAIROBI LAB", "KENYA"], mapSrc: `${BUCKET}/circuit-spa.webp`, mapAlt: "Conical flask outline" },
+  rowTop = ["Test it. Trust it."],
+  rowBottom = ["Nairobi Chemistry Lab", "Quality & Compliance"],
+  caption = "Wasi Chemistry Solutions",
   signaturePath = SIGNATURE_PATH,
   className = "",
 }: HeroPortraitHelmetZoomProps) {

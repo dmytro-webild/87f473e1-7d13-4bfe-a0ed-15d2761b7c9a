@@ -33,19 +33,17 @@ const Words = ({ text, delay, className }: { text: string; delay: number; classN
 };
 
 export default function SocialProofBrushMarquee({
-  brush = "Collabs",
-  title = "Partners",
-  titleAccent = "&campaigns",
-  description = "Lewis works with partners who share his drive for performance, craft and change, on the track and far beyond it.",
+  brush = "Sectors",
+  title = "SECTORS WE",
+  titleAccent = "SERVE",
+  description = "Providing high-precision chemistry testing, quality assurance, and compliance services across key industries in East Africa.",
   items = [
-    { name: "IWC", note: "Schaffhausen", style: "spaced" },
-    { name: "Dior", style: "serif" },
-    { name: "lululemon", style: "soft" },
-    { name: "Monster", note: "Energy", style: "condensed" },
-    { name: "Bell", style: "pill" },
-    { name: "+44", style: "wide" },
-    { name: "Almave", style: "serif-caps" },
-    { name: "Mission", note: "44", style: "caps" },
+    { name: "Agriculture", style: "spaced" },
+    { name: "Food and spices", style: "soft" },
+    { name: "Manufacturing", style: "condensed" },
+    { name: "Water", style: "pill" },
+    { name: "Oil and gas", style: "wide" },
+    { name: "Public sector", style: "caps" },
   ],
   className = "",
 }: SocialProofBrushMarqueeProps) {

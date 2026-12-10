@@ -15,8 +15,6 @@ type SocialFeedFanProps = {
   className?: string;
 };
 
-const BUCKET = "https://storage.googleapis.com/webild/default/templates/racing-driver";
-
 const Words = ({ text, delay, className = "" }: { text: string; delay: number; className?: string }) => {
   const reduce = useReducedMotion();
   return (
@@ -49,24 +47,23 @@ const FanCard = ({ item, offset, fan, narrow }: { item: Item; offset: number; fa
 };
 
 export default function SocialFeedFan({
-  badge = "44",
-  title = "What's up",
-  titleAccent = "on socials",
+  badge = "WCS",
+  title = "Follow Wasi",
+  titleAccent = "Chemistry",
   items = [
-    { imageSrc: `${BUCKET}/varsity-jacket-street-1600.webp`, imageAlt: "Street style in a varsity jacket", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/neon-night-portrait-1600.webp`, imageAlt: "Night portrait under neon lights", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/paddock-smile-1600.webp`, imageAlt: "Smiling in the paddock", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/cockpit-seat-1600.webp`, imageAlt: "In the cockpit of the race car", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/bulldog-at-home-1600.webp`, imageAlt: "At home with his bulldog", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/podium-celebration-1600.webp`, imageAlt: "Celebrating on the podium", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/grid-walk-1600.webp`, imageAlt: "Walking onto the grid", href: "https://instagram.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-woman-wearing-goggles_23-2148581881.jpg", imageAlt: "Medium shot woman wearing goggles", href: "https://linkedin.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744727.jpg", imageAlt: "Laboratory supplies for medical work", href: "https://linkedin.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/side-view-female-scientist-looking-lab-substance_23-2148492027.jpg", imageAlt: "Side view of female scientist looking at lab substance", href: "https://instagram.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg", imageAlt: "Lab glassware with blue and red liquid arrangement", href: "https://instagram.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-doctor-holding-smartphone_23-2149726942.jpg", imageAlt: "Medium shot doctor holding smartphone", href: "https://linkedin.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/doctor-with-stethoscope-tablet_23-2148168464.jpg", imageAlt: "Doctor with a stethoscope and a tablet", href: "https://whatsapp.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/woman-looking-tube-close-up_23-2148969961.jpg", imageAlt: "Woman looking at tube close up", href: "https://whatsapp.com" },
   ],
-  description = "Follow Lewis on social media",
+  description = "Follow Wasi Chemistry on social media and messaging",
   links = [
+    { text: "LinkedIn", href: "https://linkedin.com" },
     { text: "Instagram", href: "https://instagram.com" },
-    { text: "X", href: "https://x.com" },
-    { text: "TikTok", href: "https://tiktok.com" },
-    { text: "YouTube", href: "https://youtube.com" },
+    { text: "WhatsApp", href: "https://whatsapp.com" },
   ],
   className = "",
 }: SocialFeedFanProps) {

@@ -71,6 +71,94 @@ void main() {
 const WHEELS = ["wheel_fl", "wheel_fr", "wheel_rl", "wheel_rr"];
 const smoothstep = (t: number) => t * t * (3 - 2 * t);
 
+const createBeakerModel = (): THREE.Group => {
+  const model = new THREE.Group();
+
+  const glassMat = new THREE.MeshPhysicalMaterial({
+    color: 0xffffff,
+    transparent: true,
+    opacity: 0.3,
+    roughness: 0.05,
+    metalness: 0.1,
+    clearcoat: 1.0,
+    clearcoatRoughness: 0.05,
+    side: THREE.DoubleSide,
+  });
+
+  const bodyGeo = new THREE.CylinderGeometry(1.08, 0.98, 2.4, 48, 1, true);
+  const bodyMesh = new THREE.Mesh(bodyGeo, glassMat);
+  bodyMesh.position.y = 1.2;
+  bodyMesh.castShadow = true;
+  bodyMesh.receiveShadow = true;
+  model.add(bodyMesh);
+
+  const baseGeo = new THREE.CylinderGeometry(0.98, 1.0, 0.08, 48);
+  const baseMesh = new THREE.Mesh(baseGeo, glassMat);
+  baseMesh.position.y = 0.04;
+  baseMesh.castShadow = true;
+  model.add(baseMesh);
+
+  const rimGeo = new THREE.TorusGeometry(1.08, 0.04, 16, 48);
+  const rimMesh = new THREE.Mesh(rimGeo, glassMat);
+  rimMesh.rotation.x = Math.PI / 2;
+  rimMesh.position.y = 2.4;
+  model.add(rimMesh);
+
+  const liquidMat = new THREE.MeshPhysicalMaterial({
+    color: 0xe10600,
+    emissive: 0x440000,
+    roughness: 0.15,
+    metalness: 0.05,
+    transparent: true,
+    opacity: 0.88,
+    clearcoat: 0.9,
+  });
+
+  const liquidGeo = new THREE.CylinderGeometry(0.94, 0.94, 1.5, 48);
+  const liquidMesh = new THREE.Mesh(liquidGeo, liquidMat);
+  liquidMesh.position.y = 0.83;
+  liquidMesh.castShadow = true;
+  model.add(liquidMesh);
+
+  const surfaceGeo = new THREE.CircleGeometry(0.94, 48);
+  const surfaceMat = new THREE.MeshStandardMaterial({
+    color: 0xff3333,
+    roughness: 0.1,
+    metalness: 0.2,
+    side: THREE.DoubleSide,
+  });
+  const surfaceMesh = new THREE.Mesh(surfaceGeo, surfaceMat);
+  surfaceMesh.rotation.x = -Math.PI / 2;
+  surfaceMesh.position.y = 1.58;
+  model.add(surfaceMesh);
+
+  const tickMat = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.7 });
+  for (let i = 1; i <= 6; i++) {
+    const yPos = 0.3 + i * 0.32;
+    const tickGeo = new THREE.BoxGeometry(0.2, 0.02, 0.02);
+    const tickMesh = new THREE.Mesh(tickGeo, tickMat);
+    tickMesh.position.set(0.98, yPos, 0);
+    model.add(tickMesh);
+  }
+
+  const bubbleGeo = new THREE.SphereGeometry(0.03, 8, 8);
+  const bubbleMat = new THREE.MeshStandardMaterial({ color: 0xffaaaa, transparent: true, opacity: 0.6 });
+  const bubblePos = [
+    [0.3, 0.4, 0.2],
+    [-0.2, 0.7, -0.3],
+    [0.1, 1.1, 0.3],
+    [-0.4, 0.5, 0.1],
+    [0.2, 0.9, -0.2],
+  ];
+  bubblePos.forEach(([bx, by, bz]) => {
+    const bMesh = new THREE.Mesh(bubbleGeo, bubbleMat);
+    bMesh.position.set(bx, by, bz);
+    model.add(bMesh);
+  });
+
+  return model;
+};
+
 export default function CarAeroStage({ src, root, poses, wheels = WHEELS, maxSpeed = 330, onFrame, className }: CarAeroStageProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const wheelKey = wheels.join("|");
@@ -261,62 +349,64 @@ export default function CarAeroStage({ src, root, poses, wheels = WHEELS, maxSpe
         .sort((a, b) => a.y - b.y);
     };
 
-    const draco = new DRACOLoader().setDecoderPath(DRACO_DECODERS);
-    const loader = new GLTFLoader().setDRACOLoader(draco);
-    loader.load(
-      localMediaSrc(src),
-      async (gltf) => {
-        if (disposed) return;
-        const model = gltf.scene;
-        const box = new THREE.Box3().setFromObject(model);
-        model.position.set(-(box.min.x + box.max.x) / 2, -box.min.y, -(box.min.z + box.max.z) / 2);
-        model.traverse((o) => {
-          const mesh = o as THREE.Mesh;
-          if (!mesh.isMesh) return;
-          mesh.castShadow = true;
-          const material = mesh.material as THREE.MeshStandardMaterial;
-          if (material && "envMapIntensity" in material) material.envMapIntensity = 1;
-        });
-        wheelKey.split("|").forEach((name) => {
-          const wheel = model.getObjectByName(name);
-          if (wheel) wheelNodes.push(wheel);
-        });
-        car.add(model);
-        buildLines();
-        model.traverse((o) => {
-          const mesh = o as THREE.Mesh;
-          if (!mesh.isMesh) return;
-          ([] as THREE.Material[]).concat(mesh.material).forEach((m) => {
-            Object.values(m).forEach((v) => v instanceof THREE.Texture && renderer.initTexture(v));
-          });
-        });
-        if (lines) lines.visible = true;
-        layout();
-        try {
-          await renderer.compileAsync(world, camera);
-        } catch {
-          release();
-          return;
-        }
-        if (disposed) return;
-        const culled: THREE.Object3D[] = [];
-        world.traverse((o) => {
-          if (!o.frustumCulled) return;
-          culled.push(o);
-          o.frustumCulled = false;
-        });
-        camera.lookAt(0, 0.5, 0);
-        renderer.shadowMap.needsUpdate = true;
-        renderer.render(world, camera);
-        culled.forEach((o) => (o.frustumCulled = true));
-        if (lines) lines.visible = false;
-        ready = true;
+    const setupModel = async (model: THREE.Group) => {
+      if (disposed) return;
+      const box = new THREE.Box3().setFromObject(model);
+      model.position.set(-(box.min.x + box.max.x) / 2, -box.min.y, -(box.min.z + box.max.z) / 2);
+      car.add(model);
+      buildLines();
+      if (lines) lines.visible = true;
+      layout();
+      try {
+        await renderer.compileAsync(world, camera);
+      } catch {
         release();
-        start();
-      },
-      undefined,
-      () => release(),
-    );
+        return;
+      }
+      if (disposed) return;
+      camera.lookAt(0, 0.5, 0);
+      renderer.shadowMap.needsUpdate = true;
+      renderer.render(world, camera);
+      if (lines) lines.visible = false;
+      ready = true;
+      release();
+      start();
+    };
+
+    let dracoLoader: DRACOLoader | null = null;
+
+    if (src.includes("beaker")) {
+      const model = createBeakerModel();
+      setupModel(model);
+    } else {
+      dracoLoader = new DRACOLoader().setDecoderPath(DRACO_DECODERS);
+      const loader = new GLTFLoader().setDRACOLoader(dracoLoader);
+      loader.load(
+        localMediaSrc(src),
+        async (gltf) => {
+          if (disposed) return;
+          const model = gltf.scene;
+          model.traverse((o) => {
+            const mesh = o as THREE.Mesh;
+            if (!mesh.isMesh) return;
+            mesh.castShadow = true;
+            const material = mesh.material as THREE.MeshStandardMaterial;
+            if (material && "envMapIntensity" in material) material.envMapIntensity = 1;
+          });
+          wheelKey.split("|").forEach((name) => {
+            const wheel = model.getObjectByName(name);
+            if (wheel) wheelNodes.push(wheel);
+          });
+          setupModel(model);
+        },
+        undefined,
+        () => {
+          if (disposed) return;
+          const model = createBeakerModel();
+          setupModel(model);
+        },
+      );
+    }
 
     const first = Object.values(live.current.poses)[0];
     const camGoal = new THREE.Vector3();
@@ -427,7 +517,7 @@ export default function CarAeroStage({ src, root, poses, wheels = WHEELS, maxSpe
         });
       });
       envMap.dispose();
-      draco.dispose();
+      dracoLoader?.dispose();
       renderer.dispose();
     };
   }, [src, root, wheelKey]);
