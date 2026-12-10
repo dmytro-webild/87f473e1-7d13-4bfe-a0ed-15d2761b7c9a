@@ -148,17 +148,17 @@ export default function HomePage() {
             },
             {
               title: "pH and conductivity",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp?_wi=2",
               imageAlt: "pH meter and conductivity probe testing liquid solution"
             },
             {
               title: "Titration",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp?_wi=3",
               imageAlt: "chemist performing burette titration experiment in lab"
             },
             {
               title: "Acid digestion",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp?_wi=4",
               imageAlt: "fume hood acid digestion of chemical samples"
             },
             {
