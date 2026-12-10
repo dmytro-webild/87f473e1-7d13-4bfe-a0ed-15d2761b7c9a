@@ -65,14 +65,14 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="product" data-webild-section="ProductCarAeroScroll" data-webild-section-id="ProductCarAeroScroll-1" data-section="product" data-scene>
+      <div id="product" data-webild-section="ProductCarAeroScroll" data-webild-section-id="ProductCarAeroScroll-1" data-section="product">
         <ProductCarAeroScroll
           title="WCS-26"
           titleAccent="THE SAMPLE"
           description="Every product has a question. Is it safe? Does it match its label? Will it last on the shelf? We find the answer in the lab."
           primaryButton={{
             text: "How we test",
-            href: "#aero"
+            href: "#gallery"
           }}
           backWord="WCS"
           introLabel="In the lab"

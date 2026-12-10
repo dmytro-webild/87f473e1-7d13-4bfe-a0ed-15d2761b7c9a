@@ -33,7 +33,7 @@ const HoverProjectList = ({ items, columns, cursorLabel, initialActive, ariaLabe
   const showRef = useRef<(index: number | null) => void>(() => {});
   const [active, setActive] = useState<number | null>(null);
   const metaCount = Math.max(columns ? columns.length - 1 : 0, ...items.map((item) => item.meta?.length ?? 0));
-  const template = metaCount === 3 ? "minmax(0,45fr) minmax(0,15fr) minmax(0,15fr) minmax(0,25fr)" : `minmax(0,45fr)${` minmax(0,${(55 / Math.max(metaCount, 1)).toFixed(2)}fr)`.repeat(metaCount)}`;
+  const template = metaCount === 3 ? "minmax(0,45fr) minmax(0,18fr) minmax(0,18fr) minmax(0,19fr)" : `minmax(0,45fr)${` minmax(0,${(55 / Math.max(metaCount, 1)).toFixed(2)}fr)`.repeat(metaCount)}`;
 
   useEffect(() => {
     const follower = followerRef.current;
@@ -63,7 +63,7 @@ const HoverProjectList = ({ items, columns, cursorLabel, initialActive, ariaLabe
       const dir = previous === null ? 0 : index > previous ? 1 : -1;
       const img = document.createElement("img");
       img.src = items[index].imageSrc;
-      img.alt = "";
+      img.alt = items[index].imageAlt ?? items[index].title;
       img.className = "absolute inset-0 h-full w-full object-cover";
       Array.from(stack.children).forEach((old) => {
         gsap.to(old, { ...SLIDE, duration: reduce ? 0 : SLIDE.duration, yPercent: dir >= 0 ? -100 : 100, onComplete: () => old.remove() });
@@ -93,15 +93,15 @@ const HoverProjectList = ({ items, columns, cursorLabel, initialActive, ariaLabe
   }, [items, initialActive]);
 
   return (
-    <section aria-label={ariaLabel} className={cn("mx-auto w-full max-w-[76rem] px-[1.25rem] text-foreground md:px-[2rem]", className)}>
+    <div aria-label={ariaLabel} className={cn("w-full text-foreground", className)}>
       {columns && (
-        <div style={{ gridTemplateColumns: template } as CSSProperties} className="hidden gap-x-[1.5rem] pb-[0.875rem] lg:grid">
+        <div style={{ gridTemplateColumns: template } as CSSProperties} className="hidden gap-x-[1.5rem] pb-[0.875rem] border-b border-border/60 lg:grid">
           {columns.map((column, i) => (
-            <p key={i} className="truncate text-[0.8125rem] text-muted-foreground">{column}</p>
+            <p key={i} className="truncate text-[length:var(--text-small)] font-bold uppercase tracking-[0.08em] text-accent">{column}</p>
           ))}
         </div>
       )}
-      <div ref={listRef} onMouseLeave={() => showRef.current(null)} className="lg:border-b lg:border-border">
+      <div ref={listRef} onMouseLeave={() => showRef.current(null)} className="border-b border-border">
         {items.map((item, index) => (
           <a
             key={`${item.title}-${index}`}
@@ -109,28 +109,30 @@ const HoverProjectList = ({ items, columns, cursorLabel, initialActive, ariaLabe
             onMouseEnter={() => showRef.current(index)}
             style={{ "--cols": template } as CSSProperties}
             className={cn(
-              "flex flex-col gap-[1rem] border-t border-border py-[1.5rem] transition-opacity duration-500 ease-[cubic-bezier(0.625,0.05,0,1)] lg:grid lg:grid-cols-[var(--cols)] lg:items-center lg:gap-x-[1.5rem] lg:py-[1.75rem]",
-              active !== null && active !== index && "opacity-50",
+              "group flex flex-col gap-[1rem] border-t border-border py-[1.25rem] transition-all duration-500 ease-[cubic-bezier(0.625,0.05,0,1)] lg:grid lg:grid-cols-[var(--cols)] lg:items-center lg:gap-x-[1.5rem] lg:py-[1.5rem]",
+              active !== null && active !== index && "opacity-35",
             )}
           >
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[0.75rem] bg-muted lg:hidden">
-              <img src={item.imageSrc} alt={item.imageAlt ?? ""} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-card)] bg-muted border border-border lg:hidden">
+              <img src={item.imageSrc} alt={item.imageAlt ?? item.title} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
             </div>
-            <h3 className="-mb-[0.06em] min-w-0 truncate pb-[0.12em] text-[clamp(2rem,3.6vw,3.5rem)]">{item.title}</h3>
+            <h3 className="font-[family-name:var(--font-heading)] font-light uppercase tracking-[-0.03em] [font-stretch:var(--heading-stretch)] -mb-[0.06em] min-w-0 truncate pb-[0.12em] text-[clamp(1.5rem,3.2vw,2.75rem)] transition-colors duration-300 group-hover:text-accent">
+              {item.title}
+            </h3>
             {!!item.meta?.length && (
-              <div className="flex flex-wrap gap-x-[1rem] gap-y-[0.25rem] text-muted-foreground lg:contents lg:text-foreground">
+              <div className="flex flex-wrap gap-x-[1rem] gap-y-[0.25rem] text-foreground/60 lg:contents lg:text-foreground/70">
                 {item.meta.map((value, i) => (
-                  <p key={i} className="truncate text-[1rem] lg:text-[clamp(1rem,1.25vw,1.25rem)]">{value}</p>
+                  <p key={i} className="truncate text-[length:var(--text-body)] font-sans">{value}</p>
                 ))}
               </div>
             )}
           </a>
         ))}
       </div>
-      <div ref={followerRef} aria-hidden="true" className="pointer-events-none fixed left-0 top-0 z-100 hidden w-[20rem] lg:block">
+      <div ref={followerRef} aria-hidden="true" className="pointer-events-none fixed left-0 top-0 z-50 hidden w-[22rem] lg:block">
         <div
           className={cn(
-            "relative aspect-[4/5] w-full overflow-hidden rounded-[0.75rem] bg-muted transition-[scale,opacity] duration-[600ms] ease-[cubic-bezier(0.625,0.05,0,1)]",
+            "relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-card)] border border-border bg-card shadow-2xl transition-[scale,opacity] duration-[600ms] ease-[cubic-bezier(0.625,0.05,0,1)]",
             active === null ? "scale-0 opacity-0" : "scale-100 opacity-100",
           )}
         >
@@ -139,7 +141,7 @@ const HoverProjectList = ({ items, columns, cursorLabel, initialActive, ariaLabe
             <div className="absolute inset-x-0 bottom-[1rem] flex justify-center">
               <p
                 className={cn(
-                  "rounded-full bg-background px-[0.875rem] py-[0.4rem] text-[0.8125rem] font-medium text-foreground transition-[translate,opacity] duration-[600ms] ease-[cubic-bezier(0.625,0.05,0,1)]",
+                  "rounded-full bg-accent px-4 py-1.5 text-[length:var(--text-small)] font-bold uppercase tracking-wider text-accent-foreground shadow-xl transition-[translate,opacity] duration-[600ms] ease-[cubic-bezier(0.625,0.05,0,1)]",
                   active === null ? "translate-y-[1rem] opacity-0" : "translate-y-0 opacity-100",
                 )}
               >
@@ -149,7 +151,7 @@ const HoverProjectList = ({ items, columns, cursorLabel, initialActive, ariaLabe
           )}
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 
