@@ -152,7 +152,7 @@ export default function HomePage() {
             },
             {
               title: "Heavy metals by ICP-OES",
-              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/horizontal-science-banner-with-glass-containers_23-2149495022.jpg",
               imageAlt: "ICP-OES spectrometer instrument for heavy metals analysis"
             },
             {
@@ -249,8 +249,8 @@ export default function HomePage() {
               href: "https://linkedin.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg",
-              imageAlt: "Heavy metals testing equipment",
+              imageSrc: "https://img.b2bpic.net/free-photo/human-hand-making-turkish-coffee-sand-caf_23-2148209257.jpg",
+              imageAlt: "Human hand making turkish coffee on sand in caf�",
               href: "https://whatsapp.com"
             },
             {
