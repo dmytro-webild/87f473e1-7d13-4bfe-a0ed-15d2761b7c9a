@@ -51,10 +51,10 @@ const clip = {
 
 export default function GalleryScatterRun({
   items = [
-    { title: "Weighing and moisture", imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-arrangement_23-2149132654.jpg", imageAlt: "Analytical balance and laboratory equipment" },
-    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744727.jpg", imageAlt: "pH meter and conductivity probe testing liquid solution" },
-    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg", imageAlt: "Titration equipment and chemical solutions in laboratory" },
-    { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg", imageAlt: "Acid digestion test tube samples in laboratory fume hood" },
+    { title: "Weighing and moisture", imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg", imageAlt: "Still life world science day chemistry arrangement" },
+    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg", imageAlt: "World science day research composition" },
+    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg", imageAlt: "Research and innovation items for world science day celebration" },
+    { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg", imageAlt: "Top view world science day arrangement" },
     { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-containing-colored-liquids-assortment_23-2149510757.jpg", imageAlt: "Lab glassware containing colored liquids assortment" },
     { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg", imageAlt: "Stability chamber sample testing flasks" },
   ],
