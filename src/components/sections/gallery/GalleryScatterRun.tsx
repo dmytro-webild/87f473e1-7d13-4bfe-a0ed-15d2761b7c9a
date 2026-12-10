@@ -51,12 +51,12 @@ const clip = {
 
 export default function GalleryScatterRun({
   items = [
-    { title: "Weighing and moisture", imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg?_wi=2", imageAlt: "Still life world science day chemistry arrangement" },
+    { title: "Weighing and moisture", imageSrc: "https://img.b2bpic.net/free-photo/closeup-shot-tube-inside-erlenmeyer-beaker_181624-38705.jpg", imageAlt: "Closeup shot of a tube inside an Erlenmeyer beaker" },
     { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-substance-assortment_23-2149510786.jpg", imageAlt: "Laboratory glassware with colorful substance assortment" },
-    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg?_wi=1", imageAlt: "Research and innovation items for world science day celebration" },
-    { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg?_wi=1", imageAlt: "Top view world science day arrangement" },
-    { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-containing-colored-liquids-assortment_23-2149510757.jpg", imageAlt: "Lab glassware containing colored liquids assortment" },
-    { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=2", imageAlt: "Stability chamber sample testing flasks" },
+    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-assortment-still-life_23-2149481719.jpg", imageAlt: "Laboratory glassware assortment still life" },
+    { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-innovation-elements_23-2151812378.jpg", imageAlt: "World science day research and innovation elements" },
+    { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/manufacture-steel-machine-with-control-computer-clear-room_645730-186.jpg", imageAlt: "Manufacture steel machine with control computer in clear room" },
+    { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/front-view-female-doctor-protective-suit-with-mask-holding-flask-with-blue-solution-light-white-background-covid-virus-pandemic-coronavirus_140725-88839.jpg", imageAlt: "Front view female doctor in protective suit and with mask holding flask with blue solution on light white background cov" },
   ],
   quote = ["Test it. Trust it.", "Every sample, every batch,", "a clear answer."],
   quoteAccents = ["Trust", "sample", "answer"],
