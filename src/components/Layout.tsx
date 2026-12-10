@@ -47,7 +47,7 @@ export default function Layout() {
               imageAlt: "Chemical Reaction with Dry Ice and Red Liquid in Laboratory Jar"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-diverse-women-together_23-2151682128.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-diverse-women-together_23-2151682128.jpg?_wi=1",
               imageAlt: "Portrait of diverse women together"
             }
           ]}
