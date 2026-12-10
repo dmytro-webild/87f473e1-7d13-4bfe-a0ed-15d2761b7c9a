@@ -51,12 +51,12 @@ const clip = {
 
 export default function GalleryScatterRun({
   items = [
-    { title: "Weighing and moisture", imageSrc: "photo://analytical balance laboratory scale sample weighing", imageAlt: "Weighing and moisture testing" },
-    { title: "pH and conductivity", imageSrc: "photo://pH meter and conductivity probe testing liquid solution", imageAlt: "pH and conductivity testing" },
-    { title: "Titration", imageSrc: "photo://chemist performing burette titration experiment in lab", imageAlt: "Burette titration" },
-    { title: "Acid digestion", imageSrc: "photo://fume hood acid digestion of chemical samples", imageAlt: "Acid digestion" },
-    { title: "Heavy metals by ICP-OES", imageSrc: "photo://ICP-OES spectrometer instrument in chemical laboratory", imageAlt: "Heavy metals analysis by ICP-OES" },
-    { title: "Stability at 40 C and 75% RH", imageSrc: "photo://stability chamber temperature humidity testing sample bottles", imageAlt: "Stability chamber testing" },
+    { title: "Weighing and moisture", imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp", imageAlt: "analytical balance laboratory scale sample weighing" },
+    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/lab-doctor-performing-medical-exam-urine_23-2149371988.jpg", imageAlt: "Lab doctor performing medical exam of urine" },
+    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/front-view-young-female-chemist-white-suit-front-table-working-with-colorful-solutions_140725-19334.jpg", imageAlt: "Front view of young female chemist in white suit in front of table working with colorful solutions" },
+    { title: "Acid digestion", imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/race-car-front-1600.webp", imageAlt: "fume hood acid digestion of chemical samples" },
+    { title: "Heavy metals by ICP-OES", imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/race-car-rear-1600.webp", imageAlt: "ICP OES spectrometer instrument in chemical laboratory" },
+    { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/closeup-specialist-researcher-putting-solution-transparent-test-tubes-working-vaccine-development-microbiological-experiment-microbiology-laboratory-with-medical-equipment_482257-29923.jpg", imageAlt: "Closeup of specialist researcher putting solution in transparent test tubes working at vaccine development during microb" },
   ],
   quote = ["Test it. Trust it.", "Every sample, every batch,", "a clear answer."],
   quoteAccents = ["Trust", "sample", "answer"],
