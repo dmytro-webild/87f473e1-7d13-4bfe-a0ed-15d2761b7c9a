@@ -47,8 +47,8 @@ export default function Layout() {
               imageAlt: "Chemical Reaction with Dry Ice and Red Liquid in Laboratory Jar"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg",
-              imageAlt: "World science day research composition in laboratory"
+              imageSrc: "https://img.b2bpic.net/free-photo/colorful-various-cocktails-glasses_1150-38053.jpg",
+              imageAlt: "Colorful various cocktails in glasses"
             }
           ]}
           note="Send a sample to Nairobi lab"
