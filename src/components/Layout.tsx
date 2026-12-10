@@ -35,15 +35,15 @@ export default function Layout() {
           ]}
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg?_wi=1",
               imageAlt: "Still life world science day chemistry arrangement"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg?_wi=1",
               imageAlt: "Laboratory samples arrangement"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg?_wi=1",
               imageAlt: "Portrait of a smiling young male scientist"
             },
             {
@@ -75,7 +75,7 @@ export default function Layout() {
         <FooterSignaturePanel
           title="TEST IT."
           titleAccent="TRUST IT."
-          imageSrc="https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=1"
           imageAlt="Chemistry flasks in a row with different colored dangerous toxic liquid in them"
           pagesLabel="Services"
           pages={[
