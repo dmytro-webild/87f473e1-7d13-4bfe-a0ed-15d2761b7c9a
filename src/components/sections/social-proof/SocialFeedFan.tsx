@@ -51,9 +51,9 @@ export default function SocialFeedFan({
   title = "Follow Wasi",
   titleAccent = "Chemistry",
   items = [
-    { imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744705.jpg", imageAlt: "Laboratory glassware and testing supplies", href: "https://linkedin.com" },
-    { imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744727.jpg", imageAlt: "Laboratory supplies for medical work", href: "https://linkedin.com" },
-    { imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg", imageAlt: "View of laboratory test tube samples", href: "https://instagram.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg", imageAlt: "Laboratory samples arrangement", href: "https://linkedin.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg", imageAlt: "World science day research composition", href: "https://linkedin.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg", imageAlt: "Top view world science day arrangement", href: "https://instagram.com" },
     { imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg", imageAlt: "Lab glassware with blue and red liquid arrangement", href: "https://instagram.com" },
     { imageSrc: "https://img.b2bpic.net/free-photo/chemical-reaction-with-dry-ice-red-liquid-laboratory-jar_1308-189136.jpg", imageAlt: "Chemical reaction with dry ice and red liquid", href: "https://linkedin.com" },
     { imageSrc: "https://img.b2bpic.net/free-photo/still-life-arrangement-test-tubes_23-2149132609.jpg", imageAlt: "Still life arrangement of test tubes", href: "https://whatsapp.com" },
