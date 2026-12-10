@@ -35,20 +35,20 @@ export default function Layout() {
           ]}
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg?_wi=1",
-              imageAlt: "Still life world science day chemistry arrangement"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-laboratory-samples-arrangement_23-2151134958.jpg",
+              imageAlt: "Top view laboratory samples arrangement"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg?_wi=1",
-              imageAlt: "Laboratory samples arrangement"
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744720.jpg",
+              imageAlt: "Laboratory supplies for medical work"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg?_wi=1",
-              imageAlt: "Portrait of a smiling young male scientist"
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-red-substance-arrangement_23-2149731499.jpg",
+              imageAlt: "Laboratory glassware with red substance arrangement"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/colorful-various-cocktails-glasses_1150-38053.jpg",
-              imageAlt: "Colorful various cocktails in glasses"
+              imageSrc: "https://img.b2bpic.net/free-photo/closeup-shot-test-tube-with-yellow-liquid-inside-beaker-white-surface_181624-39531.jpg",
+              imageAlt: "Closeup shot of a test tube with yellow liquid inside a beaker on a white surface"
             }
           ]}
           note="Send a sample to Nairobi lab"
@@ -71,12 +71,12 @@ export default function Layout() {
       <main className="flex-grow">
         <Outlet />
       </main>
-      <footer data-webild-section="Footer" data-section="footer">
+      <footer id="footer" data-webild-section="Footer" data-section="footer">
         <FooterSignaturePanel
           title="TEST IT."
           titleAccent="TRUST IT."
-          imageSrc="https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=1"
-          imageAlt="Chemistry flasks in a row with different colored dangerous toxic liquid in them"
+          imageSrc="https://img.b2bpic.net/free-photo/front-view-female-doctor-white-medical-suit-working-writing-white-space_140725-84174.jpg"
+          imageAlt="Front view female doctor in white medical suit working and writing on white space"
           pagesLabel="Services"
           pages={[
             {
@@ -106,7 +106,7 @@ export default function Layout() {
           ]}
           highlight={{
             text: "Send a sample",
-            href: "#footer"
+            href: "#hero"
           }}
           followLabel="Follow on"
           socials={[
@@ -125,17 +125,17 @@ export default function Layout() {
           ]}
           primaryButton={{
             text: "Send a sample",
-            href: ""
+            href: "#hero"
           }}
           legal="© 2026 Wasi Chemistry Solutions. All rights reserved"
           legalLinks={[
             {
               text: "Privacy policy",
-              href: "#"
+              href: "#hero"
             },
             {
               text: "Terms",
-              href: "#"
+              href: "#hero"
             }
           ]}
         />

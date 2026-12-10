@@ -21,14 +21,14 @@ type GalleryScatterRunProps = {
 };
 
 const SLOTS = [
-  { x: 6, y: 12, w: 16, speed: 0.03, duo: false },
-  { x: 17, y: 58, w: 15, speed: -0.02, duo: true },
-  { x: 41, y: 38, w: 34, speed: 0.02, duo: false },
-  { x: 82, y: 9, w: 16, speed: -0.03, duo: true },
-  { x: 104, y: 44, w: 30, speed: 0.02, duo: false },
-  { x: 142, y: 14, w: 19, speed: -0.02, duo: true },
+  { x: 6, y: 14, w: 18, speed: 0, duo: false },
+  { x: 28, y: 50, w: 18, speed: 0, duo: false },
+  { x: 52, y: 18, w: 26, speed: 0, duo: false },
+  { x: 82, y: 52, w: 18, speed: 0, duo: false },
+  { x: 106, y: 18, w: 26, speed: 0, duo: false },
+  { x: 136, y: 48, w: 20, speed: 0, duo: false },
 ];
-const CYCLE = 136;
+const CYCLE = 160;
 const SPRING = { type: "spring" as const, stiffness: 90, damping: 26, delay: 0.08 };
 
 const Drift = ({ x, speed, left, top, width, className = "", reveal = {}, children }: { x: MotionValue<number>; speed: number; left: number; top: number; width?: number; className?: string; reveal?: Record<string, unknown>; children: React.ReactNode }) => {
@@ -51,12 +51,12 @@ const clip = {
 
 export default function GalleryScatterRun({
   items = [
-    { title: "Weighing and moisture", imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg?_wi=2", imageAlt: "Still life world science day chemistry arrangement" },
-    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg?_wi=1", imageAlt: "World science day research composition" },
-    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg?_wi=1", imageAlt: "Research and innovation items for world science day celebration" },
-    { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg?_wi=1", imageAlt: "Top view world science day arrangement" },
-    { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-containing-colored-liquids-assortment_23-2149510757.jpg", imageAlt: "Lab glassware containing colored liquids assortment" },
-    { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=2", imageAlt: "Stability chamber sample testing flasks" },
+    { title: "Weighing and moisture", imageSrc: "https://img.b2bpic.net/free-photo/closeup-shot-tube-inside-erlenmeyer-beaker_181624-38705.jpg", imageAlt: "Closeup shot of a tube inside an Erlenmeyer beaker" },
+    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-substance-assortment_23-2149510786.jpg", imageAlt: "Laboratory glassware with colorful substance assortment" },
+    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-assortment-still-life_23-2149481719.jpg", imageAlt: "Laboratory glassware assortment still life" },
+    { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-innovation-elements_23-2151812378.jpg", imageAlt: "World science day research and innovation elements" },
+    { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/manufacture-steel-machine-with-control-computer-clear-room_645730-186.jpg", imageAlt: "Manufacture steel machine with control computer in clear room" },
+    { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/front-view-female-doctor-protective-suit-with-mask-holding-flask-with-blue-solution-light-white-background-covid-virus-pandemic-coronavirus_140725-88839.jpg", imageAlt: "Front view female doctor in protective suit and with mask holding flask with blue solution on light white background cov" },
   ],
   quote = ["Test it. Trust it.", "Every sample, every batch,", "a clear answer."],
   quoteAccents = ["Trust", "sample", "answer"],
