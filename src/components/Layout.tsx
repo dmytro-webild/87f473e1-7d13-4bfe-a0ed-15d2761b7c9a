@@ -43,12 +43,12 @@ export default function Layout() {
               imageAlt: "Laboratory samples arrangement"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg?_wi=1",
-              imageAlt: "Portrait of a smiling young male scientist"
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-red-liquid-assortment_23-2149481741.jpg",
+              imageAlt: "Laboratory glassware with red liquid assortment"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/colorful-various-cocktails-glasses_1150-38053.jpg",
-              imageAlt: "Colorful various cocktails in glasses"
+              imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg",
+              imageAlt: "View of laboratory test tube samples"
             }
           ]}
           note="Send a sample to Nairobi lab"
@@ -71,7 +71,7 @@ export default function Layout() {
       <main className="flex-grow">
         <Outlet />
       </main>
-      <footer data-webild-section="Footer" data-section="footer">
+      <footer id="footer" data-webild-section="Footer" data-section="footer">
         <FooterSignaturePanel
           title="TEST IT."
           titleAccent="TRUST IT."
@@ -106,7 +106,7 @@ export default function Layout() {
           ]}
           highlight={{
             text: "Send a sample",
-            href: "#footer"
+            href: "#hero"
           }}
           followLabel="Follow on"
           socials={[
@@ -125,17 +125,17 @@ export default function Layout() {
           ]}
           primaryButton={{
             text: "Send a sample",
-            href: ""
+            href: "#hero"
           }}
           legal="© 2026 Wasi Chemistry Solutions. All rights reserved"
           legalLinks={[
             {
               text: "Privacy policy",
-              href: "#"
+              href: "#hero"
             },
             {
               text: "Terms",
-              href: "#"
+              href: "#hero"
             }
           ]}
         />

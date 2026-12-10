@@ -19,8 +19,8 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroPortraitHelmetZoom" data-webild-section-id="HeroPortraitHelmetZoom-1" data-section="hero">
         <HeroPortraitHelmetZoom
           title="WASI CHEMISTRY"
-          imageSrc="https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg?_wi=2"
-          imageAlt="Portrait of a smiling young male scientist"
+          imageSrc="https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg"
+          imageAlt="Laboratory glassware holding red chemical solutions"
           card={{
             label: "NOW TESTING",
             title: "SAMPLE INTAKE OPEN",
@@ -137,8 +137,8 @@ export default function HomePage() {
             },
             {
               title: "pH and conductivity",
-              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg?_wi=3",
-              imageAlt: "World science day research composition"
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-green-liquid-assortment_23-2149481744.jpg",
+              imageAlt: "Laboratory pH and conductivity testing setup"
             },
             {
               title: "Titration",
@@ -244,13 +244,13 @@ export default function HomePage() {
               href: "https://instagram.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg?_wi=3",
-              imageAlt: "Portrait of a smiling young male scientist",
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-red-liquid-assortment_23-2149481741.jpg",
+              imageAlt: "Laboratory glassware with red liquid",
               href: "https://linkedin.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/human-hand-making-turkish-coffee-sand-caf_23-2148209257.jpg",
-              imageAlt: "Human hand making turkish coffee on sand in caf�",
+              imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg",
+              imageAlt: "View of laboratory test tube samples",
               href: "https://whatsapp.com"
             },
             {

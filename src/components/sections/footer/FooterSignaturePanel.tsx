@@ -56,8 +56,8 @@ export default function FooterSignaturePanel({
   title = "TEST IT.",
   titleAccent = "TRUST IT.",
   signaturePath = SIGNATURE_PATH,
-  imageSrc = "https://img.b2bpic.net/free-photo/medical-researcher-dripping-blood-into-test-tube-from-micropipette-doctor-working-with-various-bacteria-tissue-pharmaceutical-research-antibiotics-against-covid19_482257-8834.jpg",
-  imageAlt = "Medical researcher dripping blood into a test tube from a micropipette. Doctor working with various bacteria and tissue,",
+  imageSrc = "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=1",
+  imageAlt = "Chemistry flasks with colorful chemical solutions",
   pagesLabel = "Services",
   pages = [
     { text: "Laboratory testing", href: "#product" },
@@ -67,7 +67,7 @@ export default function FooterSignaturePanel({
     { text: "Export & import support", href: "#product" },
     { text: "Applied research", href: "#gallery" },
   ],
-  highlight = { text: "Send a sample", href: "#footer" },
+  highlight = { text: "Send a sample", href: "#hero" },
   followLabel = "Follow on",
   socials = [
     { text: "LinkedIn", href: "https://linkedin.com" },
@@ -82,11 +82,11 @@ export default function FooterSignaturePanel({
     { name: "Oil and gas", style: "wide" },
     { name: "Public sector", style: "caps" },
   ],
-  primaryButton = { text: "Send a sample", href: "" },
+  primaryButton = { text: "Send a sample", href: "#hero" },
   legal = "© 2026 Wasi Chemistry Solutions. All rights reserved",
   legalLinks = [
-    { text: "Privacy policy", href: "#" },
-    { text: "Terms", href: "#" },
+    { text: "Privacy policy", href: "#hero" },
+    { text: "Terms", href: "#hero" },
   ],
   className = "",
 }: FooterSignaturePanelProps) {

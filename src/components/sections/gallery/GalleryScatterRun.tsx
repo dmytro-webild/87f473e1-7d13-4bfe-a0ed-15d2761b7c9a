@@ -21,14 +21,14 @@ type GalleryScatterRunProps = {
 };
 
 const SLOTS = [
-  { x: 6, y: 12, w: 16, speed: 0.03, duo: false },
-  { x: 17, y: 58, w: 15, speed: -0.02, duo: true },
-  { x: 41, y: 38, w: 34, speed: 0.02, duo: false },
-  { x: 82, y: 9, w: 16, speed: -0.03, duo: true },
-  { x: 104, y: 44, w: 30, speed: 0.02, duo: false },
-  { x: 142, y: 14, w: 19, speed: -0.02, duo: true },
+  { x: 6, y: 14, w: 18, speed: 0, duo: false },
+  { x: 28, y: 50, w: 18, speed: 0, duo: false },
+  { x: 52, y: 18, w: 26, speed: 0, duo: false },
+  { x: 82, y: 52, w: 18, speed: 0, duo: false },
+  { x: 106, y: 18, w: 26, speed: 0, duo: false },
+  { x: 136, y: 48, w: 20, speed: 0, duo: false },
 ];
-const CYCLE = 136;
+const CYCLE = 160;
 const SPRING = { type: "spring" as const, stiffness: 90, damping: 26, delay: 0.08 };
 
 const Drift = ({ x, speed, left, top, width, className = "", reveal = {}, children }: { x: MotionValue<number>; speed: number; left: number; top: number; width?: number; className?: string; reveal?: Record<string, unknown>; children: React.ReactNode }) => {
@@ -52,7 +52,7 @@ const clip = {
 export default function GalleryScatterRun({
   items = [
     { title: "Weighing and moisture", imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg?_wi=2", imageAlt: "Still life world science day chemistry arrangement" },
-    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg?_wi=1", imageAlt: "World science day research composition" },
+    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-green-liquid-assortment_23-2149481744.jpg", imageAlt: "Laboratory pH and conductivity testing glassware" },
     { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg?_wi=1", imageAlt: "Research and innovation items for world science day celebration" },
     { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg?_wi=1", imageAlt: "Top view world science day arrangement" },
     { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-containing-colored-liquids-assortment_23-2149510757.jpg", imageAlt: "Lab glassware containing colored liquids assortment" },
