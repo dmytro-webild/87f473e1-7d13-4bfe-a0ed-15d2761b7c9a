@@ -35,12 +35,12 @@ export default function Layout() {
           ]}
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg?_wi=1",
-              imageAlt: "Still life world science day chemistry arrangement"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-laboratory-samples-arrangement_23-2151134958.jpg",
+              imageAlt: "Top view laboratory samples arrangement"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg?_wi=1",
-              imageAlt: "Laboratory samples arrangement"
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744720.jpg",
+              imageAlt: "Laboratory supplies for medical work"
             },
             {
               imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-red-substance-arrangement_23-2149731499.jpg",
@@ -75,8 +75,8 @@ export default function Layout() {
         <FooterSignaturePanel
           title="TEST IT."
           titleAccent="TRUST IT."
-          imageSrc="https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=1"
-          imageAlt="Chemistry flasks in a row with different colored dangerous toxic liquid in them"
+          imageSrc="https://img.b2bpic.net/free-photo/front-view-female-doctor-white-medical-suit-working-writing-white-space_140725-84174.jpg"
+          imageAlt="Front view female doctor in white medical suit working and writing on white space"
           pagesLabel="Services"
           pages={[
             {
