@@ -19,7 +19,7 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroPortraitHelmetZoom" data-webild-section-id="HeroPortraitHelmetZoom-1" data-section="hero">
         <HeroPortraitHelmetZoom
           title="WASI CHEMISTRY"
-          imageSrc="https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg?_wi=2"
           imageAlt="Portrait of a smiling young male scientist"
           card={{
             label: "NOW TESTING",
@@ -132,22 +132,22 @@ export default function HomePage() {
           items={[
             {
               title: "Weighing and moisture",
-              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg?_wi=3",
               imageAlt: "Still life world science day chemistry arrangement"
             },
             {
               title: "pH and conductivity",
-              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg?_wi=3",
               imageAlt: "World science day research composition"
             },
             {
               title: "Titration",
-              imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg?_wi=2",
               imageAlt: "Research and innovation items for world science day celebration"
             },
             {
               title: "Acid digestion",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg?_wi=3",
               imageAlt: "Top view world science day arrangement"
             },
             {
@@ -157,7 +157,7 @@ export default function HomePage() {
             },
             {
               title: "Stability at 40 C and 75% RH",
-              imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=4",
               imageAlt: "Stability chamber sample testing flasks"
             }
           ]}
@@ -224,27 +224,27 @@ export default function HomePage() {
           titleAccent="Chemistry"
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg?_wi=3",
               imageAlt: "Laboratory samples arrangement",
               href: "https://linkedin.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg?_wi=4",
               imageAlt: "World science day research composition",
               href: "https://linkedin.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg?_wi=4",
               imageAlt: "Top view world science day arrangement",
               href: "https://instagram.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg?_wi=3",
               imageAlt: "Research and innovation items for world science day celebration",
               href: "https://instagram.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg?_wi=3",
               imageAlt: "Portrait of a smiling young male scientist",
               href: "https://linkedin.com"
             },
@@ -254,7 +254,7 @@ export default function HomePage() {
               href: "https://whatsapp.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=5",
               imageAlt: "Chemistry flasks in laboratory",
               href: "https://whatsapp.com"
             }
