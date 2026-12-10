@@ -12,9 +12,9 @@ import "./markerReveal.css";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type ParticleShape = "screen" | "code" | "pen" | "bag" | "chart" | "globe";
+type ParticleShape = "screen" | "code" | "pen" | "bag" | "chart" | "globe" | "leaf" | "droplet" | "oil";
 
-type ParticleBentoItem = { title?: string; tags?: string[]; shape: ParticleShape };
+type ParticleBentoItem = { title?: string; description?: string; tags?: string[]; shape: ParticleShape };
 
 type ParticleBentoProps = {
   items?: ParticleBentoItem[];
@@ -136,6 +136,48 @@ const DRAW: Record<ParticleShape, (ctx: CanvasRenderingContext2D) => void> = {
     ctx.lineTo(402, 166);
     ctx.moveTo(110, 346);
     ctx.lineTo(402, 346);
+    ctx.stroke();
+  },
+  leaf: (ctx) => {
+    ctx.lineWidth = 26;
+    ctx.beginPath();
+    ctx.moveTo(256, 80);
+    ctx.bezierCurveTo(390, 120, 420, 320, 256, 432);
+    ctx.bezierCurveTo(92, 320, 122, 120, 256, 80);
+    ctx.closePath();
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(256, 120);
+    ctx.lineTo(256, 420);
+    ctx.moveTo(256, 260);
+    ctx.lineTo(330, 200);
+    ctx.moveTo(256, 320);
+    ctx.lineTo(182, 260);
+    ctx.stroke();
+  },
+  droplet: (ctx) => {
+    ctx.lineWidth = 26;
+    ctx.beginPath();
+    ctx.moveTo(256, 76);
+    ctx.bezierCurveTo(360, 230, 410, 310, 410, 360);
+    ctx.arc(256, 360, 154, 0, Math.PI);
+    ctx.bezierCurveTo(102, 310, 152, 230, 256, 76);
+    ctx.closePath();
+    ctx.stroke();
+  },
+  oil: (ctx) => {
+    ctx.lineWidth = 26;
+    ctx.beginPath();
+    ctx.roundRect(156, 110, 200, 290, 36);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(156, 180);
+    ctx.lineTo(356, 180);
+    ctx.moveTo(156, 330);
+    ctx.lineTo(356, 330);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(256, 255, 36, 0, Math.PI * 2);
     ctx.stroke();
   },
 };
@@ -419,7 +461,7 @@ const ParticleBento = ({ items = DEFAULT_ITEMS, label, title, primaryButton, sec
             <div className="flex min-w-0 flex-col gap-4 md:max-w-xl">
               {label && <p className="inline-flex w-fit items-center rounded-full border border-border bg-secondary/60 px-3 py-1 text-[0.8125rem] font-medium text-foreground font-body">{label}</p>}
               {title && (
-                <MarkerText as="h2" color="var(--foreground)" className="text-balance font-(family-name:--font-heading) text-[clamp(2rem,3.4vw,3.25rem)] leading-[1.05] tracking-[-0.02em]">
+                <MarkerText as="h2" color="var(--foreground)" className="text-balance font-[family-name:var(--font-heading)] text-[clamp(2rem,3.4vw,3.25rem)] leading-[1.05] tracking-[-0.02em]">
                   {title}
                 </MarkerText>
               )}
@@ -469,9 +511,10 @@ const ParticleBento = ({ items = DEFAULT_ITEMS, label, title, primaryButton, sec
                 >
                   <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle,color-mix(in_srgb,var(--foreground)_8%,transparent)_1px,transparent_1.5px)] [background-size:22px_22px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />
                 </div>
-                {(item.title || (item.tags && item.tags.length > 0)) && (
+                {(item.title || item.description || (item.tags && item.tags.length > 0)) && (
                 <div className={cn("flex flex-1 flex-col gap-3 p-6 pt-0", dense ? "md:px-6 md:pb-5" : "md:p-8 md:pt-0")}>
-                  {item.title && <h3 className={cn("line-clamp-2 pb-[0.12em] font-(family-name:--font-heading) leading-[1.1] tracking-[-0.02em]", dense ? "text-[clamp(1.25rem,1.6vw,1.5rem)]" : "text-[clamp(1.75rem,2.6vw,2.5rem)]")}>{item.title}</h3>}
+                  {item.title && <h3 className={cn("line-clamp-2 pb-[0.12em] font-[family-name:var(--font-heading)] uppercase leading-[1.1] tracking-[-0.02em]", dense ? "text-[clamp(1.25rem,1.6vw,1.5rem)]" : "text-[clamp(1.5rem,2.2vw,2rem)]")}>{item.title}</h3>}
+                  {item.description && <p className="text-[length:var(--text-body)] text-foreground/70 leading-relaxed">{item.description}</p>}
                   {item.tags && item.tags.length > 0 && (
                     <div className="mt-auto flex flex-wrap gap-2 pt-2">
                       {item.tags.map((tag) => (
