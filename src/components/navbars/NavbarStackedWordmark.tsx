@@ -5,7 +5,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import Media from "@/components/kit/Media";
 import useMenuDialog from "@/components/kit/useMenuDialog";
 
-type Link = { text: string; href: string };
+type Link = { text: string; href: string; onClick?: (e: React.MouseEvent<HTMLAnchorElement>) => void };
 type Photo = { imageSrc: string; imageAlt?: string };
 
 type NavbarStackedWordmarkProps = {
@@ -107,7 +107,7 @@ export default function NavbarStackedWordmark({
         </p>
         <div className="pointer-events-auto flex items-center gap-2.5">
           {button && (
-            <a href={button.href} className="btn-primary !h-11 !gap-2 !px-4 lg:!h-[3.25rem] lg:!px-[1.4rem]">
+            <a href={button.href} onClick={button.onClick} className="btn-primary !h-11 !gap-2 !px-4 lg:!h-[3.25rem] lg:!px-[1.4rem]">
               <BagIcon />
               <p className="btn-label">{button.text}</p>
             </a>
@@ -144,7 +144,14 @@ export default function NavbarStackedWordmark({
               </a>
               <div className="flex items-center gap-2.5">
                 {button && (
-                  <a href={button.href} onClick={() => setOpen(false)} className="btn-primary !h-11 !gap-2 !px-4 lg:!h-[3.25rem] lg:!px-[1.4rem]">
+                  <a
+                    href={button.href}
+                    onClick={(e) => {
+                      setOpen(false);
+                      if (button.onClick) button.onClick(e);
+                    }}
+                    className="btn-primary !h-11 !gap-2 !px-4 lg:!h-[3.25rem] lg:!px-[1.4rem]"
+                  >
                     <BagIcon />
                     <p className="btn-label">{button.text}</p>
                   </a>
