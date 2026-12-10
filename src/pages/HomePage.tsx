@@ -137,27 +137,27 @@ export default function HomePage() {
             },
             {
               title: "pH and conductivity",
-              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-arrangement_23-2149132652.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-arrangement_23-2149132652.jpg?_wi=2",
               imageAlt: "Still life world science day arrangement"
             },
             {
               title: "Titration",
-              imageSrc: "https://img.b2bpic.net/free-photo/blue-liquid-laboratory-glassware-arrangement_23-2149481690.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/blue-liquid-laboratory-glassware-arrangement_23-2149481690.jpg?_wi=2",
               imageAlt: "Blue liquid in laboratory glassware arrangement"
             },
             {
               title: "Acid digestion",
-              imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053781.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053781.jpg?_wi=2",
               imageAlt: "View of laboratory test tube samples"
             },
             {
               title: "Heavy metals by ICP-OES",
-              imageSrc: "https://img.b2bpic.net/free-photo/table-with-solutions-microscope-white_140725-94164.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/table-with-solutions-microscope-white_140725-94164.jpg?_wi=2",
               imageAlt: "table with solutions and microscope on white"
             },
             {
               title: "Stability at 40 C and 75% RH",
-              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-arrangement-with-microscope-copy-space_23-2149112682.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-arrangement-with-microscope-copy-space_23-2149112682.jpg?_wi=2",
               imageAlt: "World science day arrangement with microscope and copy space"
             }
           ]}
