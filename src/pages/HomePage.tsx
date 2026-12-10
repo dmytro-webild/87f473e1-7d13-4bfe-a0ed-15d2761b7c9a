@@ -142,23 +142,23 @@ export default function HomePage() {
             },
             {
               title: "Titration",
-              imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg?_wi=2",
-              imageAlt: "Research and innovation items for world science day celebration"
+              imageSrc: "https://img.b2bpic.net/free-photo/blue-liquid-laboratory-glassware-arrangement_23-2149481690.jpg",
+              imageAlt: "Blue liquid in laboratory glassware arrangement"
             },
             {
               title: "Acid digestion",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg?_wi=3",
-              imageAlt: "Top view world science day arrangement"
+              imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053781.jpg",
+              imageAlt: "View of laboratory test tube samples"
             },
             {
               title: "Heavy metals by ICP-OES",
-              imageSrc: "https://img.b2bpic.net/free-photo/horizontal-science-banner-with-glass-containers_23-2149495022.jpg",
-              imageAlt: "ICP-OES spectrometer instrument for heavy metals analysis"
+              imageSrc: "https://img.b2bpic.net/free-photo/table-with-solutions-microscope-white_140725-94164.jpg",
+              imageAlt: "table with solutions and microscope on white"
             },
             {
               title: "Stability at 40 C and 75% RH",
-              imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=4",
-              imageAlt: "Stability chamber sample testing flasks"
+              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-arrangement-with-microscope-copy-space_23-2149112682.jpg",
+              imageAlt: "World science day arrangement with microscope and copy space"
             }
           ]}
           quote={[
@@ -224,8 +224,8 @@ export default function HomePage() {
           titleAccent="Chemistry"
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg?_wi=3",
-              imageAlt: "Laboratory samples arrangement",
+              imageSrc: "https://img.b2bpic.net/free-photo/equipment-researchers_23-2148824216.jpg",
+              imageAlt: "Equipment for researchers",
               href: "https://linkedin.com"
             },
             {
@@ -234,8 +234,8 @@ export default function HomePage() {
               href: "https://linkedin.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg?_wi=4",
-              imageAlt: "Top view world science day arrangement",
+              imageSrc: "https://img.b2bpic.net/free-photo/microbiologist-biotechnology-researchers-working-vaccine-development-late-night-chemistry-equipped-laboratory_482257-530.jpg",
+              imageAlt: "Microbiologist biotechnology researchers working for vaccine development late at night in chemistry equipped laboratory",
               href: "https://instagram.com"
             },
             {
@@ -254,8 +254,8 @@ export default function HomePage() {
               href: "https://whatsapp.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=5",
-              imageAlt: "Chemistry flasks in laboratory",
+              imageSrc: "https://img.b2bpic.net/free-photo/medical-physician-looking-phone-with-green-screen-hospital-cabinet-nurse-getting-out-elevator-healthcare-specialist-hospital-cabinet-using-smartphone-with-mockup_482257-3091.jpg",
+              imageAlt: "Medical physician looking at phone with green screen in hospital cabinet and nurse getting out of elevator. Healthcare s",
               href: "https://whatsapp.com"
             }
           ]}
