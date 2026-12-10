@@ -6,20 +6,38 @@ import * as THREE from "three";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { frameBudget } from "@/components/kit/frameBudget";
-import MarkerText from "@/components/kit/MarkerText";
 import { BEAD_FRAGMENT, BEAD_VERTEX, BeadCloud, StirField } from "@/components/kit/beadCloud";
 import "./markerReveal.css";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type ParticleShape = "screen" | "code" | "pen" | "bag" | "chart" | "globe";
+export type ParticleShape =
+  | "agri"
+  | "water"
+  | "oil"
+  | "weighing"
+  | "ph"
+  | "metals"
+  | "screen"
+  | "code"
+  | "pen"
+  | "bag"
+  | "chart"
+  | "globe";
 
-type ParticleBentoItem = { title?: string; tags?: string[]; shape: ParticleShape };
+export type ParticleBentoItem = {
+  title?: string;
+  description?: string;
+  tags?: string[];
+  shape: ParticleShape;
+};
 
-type ParticleBentoProps = {
+export type ParticleBentoProps = {
   items?: ParticleBentoItem[];
   label?: string;
   title?: string;
+  titleAccent?: string;
+  description?: string;
   primaryButton?: { text: string; href: string };
   secondaryButton?: { text: string; href: string };
   ariaLabel?: string;
@@ -28,18 +46,146 @@ type ParticleBentoProps = {
 };
 
 const DEFAULT_ITEMS: ParticleBentoItem[] = [
-  { title: "Online presence", shape: "screen" },
-  { title: "Custom tools", shape: "code" },
-  { title: "Brand and design", shape: "pen" },
-  { title: "Sales and bookings", shape: "bag" },
-  { title: "Steady growth", shape: "chart" },
+  {
+    title: "Agriculture Testing",
+    description: "Soil & fertiliser analysis, EDTA chelates, and adjuvants formulated for regional flower farms.",
+    tags: ["Soil & Fertiliser", "Crop Inputs"],
+    shape: "agri",
+  },
+  {
+    title: "Water Testing",
+    description: "Comprehensive analytical testing for irrigation, drinking water, and industrial effluent to KEBS standards.",
+    tags: ["Purity & pH", "Conductivity"],
+    shape: "water",
+  },
+  {
+    title: "Oil & Gas Testing",
+    description: "Chemical purity, viscosity, and elemental composition testing for petroleum products and lubricants.",
+    tags: ["Fuels & Oils", "Lubricants"],
+    shape: "oil",
+  },
+  {
+    title: "Weighing & Moisture",
+    description: "Gravimetric moisture determination and precise mass analysis under controlled laboratory conditions.",
+    tags: ["Wet Chemistry", "Mass Analysis"],
+    shape: "weighing",
+  },
+  {
+    title: "pH & Conductivity",
+    description: "High-precision electrochemical measurements for chemical formulation stability and ion balance.",
+    tags: ["Electrochemical", "Formulation"],
+    shape: "ph",
+  },
+  {
+    title: "Heavy Metals by ICP-OES",
+    description: "Trace elemental screening for heavy metal contamination in agricultural produce, spices, and raw materials.",
+    tags: ["ICP-OES", "Trace Screening"],
+    shape: "metals",
+  },
 ];
 
 const ease = [0.22, 1, 0.36, 1] as const;
 const TINTED_FRAGMENT = `uniform vec3 uTint;\n${BEAD_FRAGMENT.replace("vec3(0.88, 0.885, 0.89)", "uTint")}`;
-const SPANS = ["md:col-span-4", "md:col-span-2", "md:col-span-2", "md:col-span-2", "md:col-span-2"];
+const SPANS = ["md:col-span-2", "md:col-span-2", "md:col-span-2", "md:col-span-2", "md:col-span-2", "md:col-span-2"];
 
 const DRAW: Record<ParticleShape, (ctx: CanvasRenderingContext2D) => void> = {
+  agri: (ctx) => {
+    ctx.lineWidth = 26;
+    ctx.beginPath();
+    ctx.moveTo(256, 64);
+    ctx.quadraticCurveTo(430, 190, 376, 396);
+    ctx.quadraticCurveTo(256, 456, 136, 396);
+    ctx.quadraticCurveTo(82, 190, 256, 64);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(256, 64);
+    ctx.quadraticCurveTo(240, 260, 256, 444);
+    ctx.stroke();
+    ctx.lineWidth = 18;
+    ctx.beginPath();
+    ctx.moveTo(250, 180); ctx.lineTo(336, 140);
+    ctx.moveTo(252, 260); ctx.lineTo(346, 230);
+    ctx.moveTo(252, 330); ctx.lineTo(326, 310);
+    ctx.stroke();
+  },
+  water: (ctx) => {
+    ctx.lineWidth = 28;
+    ctx.beginPath();
+    ctx.moveTo(256, 64);
+    ctx.bezierCurveTo(130, 230, 96, 320, 96, 376);
+    ctx.bezierCurveTo(96, 460, 168, 480, 256, 480);
+    ctx.bezierCurveTo(344, 480, 416, 460, 416, 376);
+    ctx.bezierCurveTo(416, 320, 382, 230, 256, 64);
+    ctx.closePath();
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(196, 348, 28, 0, Math.PI * 2);
+    ctx.fill();
+  },
+  oil: (ctx) => {
+    ctx.lineWidth = 26;
+    ctx.beginPath();
+    ctx.moveTo(192, 70); ctx.lineTo(320, 70);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(224, 70); ctx.lineTo(224, 190);
+    ctx.lineTo(92, 420);
+    ctx.quadraticCurveTo(256, 470, 420, 420);
+    ctx.lineTo(288, 190); ctx.lineTo(288, 70);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(136, 350);
+    ctx.quadraticCurveTo(256, 330, 376, 350);
+    ctx.lineTo(404, 404);
+    ctx.quadraticCurveTo(256, 454, 108, 404);
+    ctx.closePath();
+    ctx.fill();
+  },
+  weighing: (ctx) => {
+    ctx.lineWidth = 26;
+    ctx.beginPath();
+    ctx.moveTo(256, 90); ctx.lineTo(256, 390);
+    ctx.moveTo(140, 390); ctx.lineTo(372, 390);
+    ctx.stroke();
+    ctx.lineWidth = 22;
+    ctx.beginPath();
+    ctx.moveTo(104, 160); ctx.lineTo(408, 160);
+    ctx.stroke();
+    ctx.lineWidth = 14;
+    ctx.beginPath();
+    ctx.moveTo(104, 160); ctx.lineTo(74, 280); ctx.lineTo(134, 280); ctx.closePath();
+    ctx.moveTo(408, 160); ctx.lineTo(378, 280); ctx.lineTo(438, 280); ctx.closePath();
+    ctx.fill();
+  },
+  ph: (ctx) => {
+    ctx.lineWidth = 26;
+    ctx.beginPath();
+    ctx.arc(256, 310, 160, Math.PI * 1.1, Math.PI * 1.9);
+    ctx.stroke();
+    ctx.lineWidth = 22;
+    ctx.beginPath();
+    ctx.moveTo(256, 310);
+    ctx.lineTo(350, 180);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(256, 310, 26, 0, Math.PI * 2);
+    ctx.fill();
+  },
+  metals: (ctx) => {
+    ctx.lineWidth = 24;
+    ctx.beginPath();
+    ctx.moveTo(256, 56);
+    ctx.lineTo(366, 160);
+    ctx.lineTo(366, 352);
+    ctx.lineTo(256, 456);
+    ctx.lineTo(146, 352);
+    ctx.lineTo(146, 160);
+    ctx.closePath();
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(256, 256, 48, 0, Math.PI * 2);
+    ctx.fill();
+  },
   screen: (ctx) => {
     ctx.lineWidth = 30;
     ctx.beginPath();
@@ -152,7 +298,8 @@ function makeShapeGeometry(shape: ParticleShape, count: number, width: number) {
     ctx.strokeStyle = "#fff";
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
-    DRAW[shape](ctx);
+    const drawFn = DRAW[shape] || DRAW.chart;
+    drawFn(ctx);
   };
   paint();
   const mask = ctx.getImageData(0, 0, size, size).data;
@@ -164,12 +311,13 @@ function makeShapeGeometry(shape: ParticleShape, count: number, width: number) {
   const filled: number[] = [];
   for (let i = 0; i < size * size; i++) if (mask[i * 4] > 128) filled.push(i);
 
-  const positions = new Float32Array(count * 3);
-  const scatter = new Float32Array(count * 3);
-  const randoms = new Float32Array(count);
+  const safeCount = filled.length > 0 ? count : 100;
+  const positions = new Float32Array(safeCount * 3);
+  const scatter = new Float32Array(safeCount * 3);
+  const randoms = new Float32Array(safeCount);
   const scale = width / size;
-  for (let i = 0; i < count; i++) {
-    const px = filled[Math.floor(Math.random() * filled.length)];
+  for (let i = 0; i < safeCount; i++) {
+    const px = filled.length > 0 ? filled[Math.floor(Math.random() * filled.length)] : 0;
     const x = (px % size) + Math.random() - 0.5;
     const y = Math.floor(px / size) + Math.random() - 0.5;
     const h = height[px * 4] / 255;
@@ -192,7 +340,18 @@ function makeShapeGeometry(shape: ParticleShape, count: number, width: number) {
   return geometry;
 }
 
-const ParticleBento = ({ items = DEFAULT_ITEMS, label, title, primaryButton, secondaryButton, ariaLabel, className, still = false }: ParticleBentoProps) => {
+const ParticleBento = ({
+  items = DEFAULT_ITEMS,
+  label,
+  title,
+  titleAccent,
+  description,
+  primaryButton,
+  secondaryButton,
+  ariaLabel,
+  className,
+  still = false,
+}: ParticleBentoProps) => {
   const gridRef = useRef<HTMLDivElement>(null);
   const hostRef = useRef<HTMLDivElement>(null);
   const slotRefs = useRef<(HTMLDivElement | null)[]>([]);
@@ -218,9 +377,10 @@ const ParticleBento = ({ items = DEFAULT_ITEMS, label, title, primaryButton, sec
     renderer.domElement.style.cssText = "width:100%;height:100%;display:block";
     renderer.setScissorTest(true);
 
-    const foreground = getComputedStyle(host).getPropertyValue("--foreground").trim();
+    const accentColor = getComputedStyle(host).getPropertyValue("--accent").trim() || getComputedStyle(host).getPropertyValue("--foreground").trim();
     const tint = new THREE.Color(0.88, 0.885, 0.89);
-    if (foreground) tint.setStyle(foreground, THREE.LinearSRGBColorSpace);
+    if (accentColor) tint.setStyle(accentColor, THREE.LinearSRGBColorSpace);
+
     const isMobile = window.innerWidth < 768;
     const SHAPE_W = 3.1;
     const makeShape = (item: ParticleBentoItem) => {
@@ -271,6 +431,7 @@ const ParticleBento = ({ items = DEFAULT_ITEMS, label, title, primaryButton, sec
         seenAt: -1,
       };
     };
+
     const shapes: ReturnType<typeof makeShape>[] = [];
     let buildTimer = 0;
     const build = (i: number) => {
@@ -407,38 +568,43 @@ const ParticleBento = ({ items = DEFAULT_ITEMS, label, title, primaryButton, sec
     };
   }, [items, still]);
 
-  const hasHeader = Boolean(label || title || primaryButton || secondaryButton);
+  const hasHeader = Boolean(label || title || primaryButton || secondaryButton || description);
   const row = items.length % 3 === 0;
-  const dense = items.length > 3;
 
   return (
-    <section aria-label={ariaLabel || title || label || "Services"} className={cn("marker-reveal relative bg-background px-6 py-28 text-foreground md:px-12 md:py-40", className)}>
-      <div className={cn("mx-auto flex max-w-6xl flex-col gap-10", row ? "md:gap-8" : "md:gap-14")}>
+    <section aria-label={ariaLabel || title || label || "Services"} className={cn("marker-reveal relative bg-background px-[var(--gutter)] py-[var(--section-space)] text-foreground", className)}>
+      <div className={cn("mx-auto flex w-[var(--container)] flex-col gap-10 md:gap-14")}>
         {hasHeader && (
-          <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between md:gap-12">
-            <div className="flex min-w-0 flex-col gap-4 md:max-w-xl">
-              {label && <p className="inline-flex w-fit items-center rounded-full border border-border bg-secondary/60 px-3 py-1 text-[0.8125rem] font-medium text-foreground font-body">{label}</p>}
+          <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between md:gap-12">
+            <div className="flex min-w-0 flex-col gap-3 md:max-w-2xl">
+              {label && (
+                <div className="flex items-center gap-2.5">
+                  <div aria-hidden="true" className="size-1.5 rounded-full bg-accent" />
+                  <p className="text-[length:var(--text-small)] font-semibold uppercase tracking-[0.04em] text-foreground/80">{label}</p>
+                </div>
+              )}
               {title && (
-                <MarkerText as="h2" color="var(--foreground)" className="text-balance font-(family-name:--font-heading) text-[clamp(2rem,3.4vw,3.25rem)] leading-[1.05] tracking-[-0.02em]">
-                  {title}
-                </MarkerText>
+                <h2 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h2)] !font-light leading-[0.94] tracking-[-0.04em] uppercase [font-stretch:125%]">
+                  {title} {titleAccent && <span className="text-accent">{titleAccent}</span>}
+                </h2>
+              )}
+              {description && (
+                <p className="mt-1 max-w-xl text-[length:var(--text-body)] leading-[1.65] text-foreground/60">{description}</p>
               )}
             </div>
             {(primaryButton || secondaryButton) && (
-              <div className="flex max-w-md flex-col gap-5">
-                {(primaryButton || secondaryButton) && (
-                  <div className="flex flex-wrap gap-3">
-                    {primaryButton && (
-                      <a href={primaryButton.href} className="btn-primary inline-flex h-10 items-center justify-center rounded-[var(--radius-button,999px)] bg-primary px-5 text-[0.85rem] font-medium text-primary-foreground">
-                        {primaryButton.text}
-                      </a>
-                    )}
-                    {secondaryButton && (
-                      <a href={secondaryButton.href} className="btn-secondary inline-flex h-10 items-center justify-center rounded-[var(--radius-button,999px)] bg-secondary px-5 text-[0.85rem] font-medium text-secondary-foreground">
-                        {secondaryButton.text}
-                      </a>
-                    )}
-                  </div>
+              <div className="flex flex-wrap gap-3">
+                {primaryButton && (
+                  <a href={primaryButton.href} className="btn-secondary">
+                    <span className="btn-label">{primaryButton.text}</span>
+                    <div aria-hidden="true" className="btn-dot" />
+                  </a>
+                )}
+                {secondaryButton && (
+                  <a href={secondaryButton.href} className="btn-secondary">
+                    <span className="btn-label">{secondaryButton.text}</span>
+                    <div aria-hidden="true" className="btn-dot" />
+                  </a>
                 )}
               </div>
             )}
@@ -448,16 +614,16 @@ const ParticleBento = ({ items = DEFAULT_ITEMS, label, title, primaryButton, sec
         <div ref={gridRef} className="relative">
           <div ref={hostRef} className="pointer-events-none absolute inset-0 z-10" />
 
-          <ul className="grid grid-cols-1 gap-4 md:grid-cols-6">
+          <ul className="grid grid-cols-1 gap-5 md:grid-cols-6">
             {items.map((item, i) => (
               <motion.li
                 key={i}
-                initial={reduceMotion ? false : { opacity: 0 }}
-                whileInView={{ opacity: 1 }}
+                initial={reduceMotion ? false : { opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-5%" }}
-                transition={{ duration: 0.9, ease, delay: (i % 3) * 0.08 }}
+                transition={{ duration: 0.7, ease, delay: (i % 3) * 0.08 }}
                 className={
-                  "group relative flex flex-col overflow-hidden rounded-[var(--radius-card,1.5rem)] border border-foreground/10 bg-foreground/[0.03] transition-colors duration-500 hover:border-foreground/25 hover:bg-foreground/[0.05] " +
+                  "group relative flex flex-col overflow-hidden rounded-[var(--radius-card)] border border-border bg-glass backdrop-blur-sm transition-all duration-500 hover:border-accent/40 hover:bg-foreground/[0.04] " +
                   (row ? "md:col-span-2" : SPANS[i % SPANS.length])
                 }
               >
@@ -465,23 +631,32 @@ const ParticleBento = ({ items = DEFAULT_ITEMS, label, title, primaryButton, sec
                   ref={(el) => {
                     slotRefs.current[i] = el;
                   }}
-                  className={"relative w-full " + (row ? (dense ? "aspect-[16/9]" : "aspect-[16/9] md:aspect-[16/10]") : i === 0 ? "aspect-[16/8]" : "aspect-[16/11]")}
+                  className="relative w-full aspect-[16/10]"
                 >
-                  <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle,color-mix(in_srgb,var(--foreground)_8%,transparent)_1px,transparent_1.5px)] [background-size:22px_22px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />
+                  <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle,color-mix(in_srgb,var(--accent)_18%,transparent)_1px,transparent_1.5px)] [background-size:22px_22px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />
                 </div>
-                {(item.title || (item.tags && item.tags.length > 0)) && (
-                <div className={cn("flex flex-1 flex-col gap-3 p-6 pt-0", dense ? "md:px-6 md:pb-5" : "md:p-8 md:pt-0")}>
-                  {item.title && <h3 className={cn("line-clamp-2 pb-[0.12em] font-(family-name:--font-heading) leading-[1.1] tracking-[-0.02em]", dense ? "text-[clamp(1.25rem,1.6vw,1.5rem)]" : "text-[clamp(1.75rem,2.6vw,2.5rem)]")}>{item.title}</h3>}
-                  {item.tags && item.tags.length > 0 && (
-                    <div className="mt-auto flex flex-wrap gap-2 pt-2">
-                      {item.tags.map((tag) => (
-                        <p key={tag} className="rounded-full border border-foreground/15 px-3 py-1 text-xs text-foreground/70 [font-family:var(--font-label,var(--font-mono))]">
-                          {tag}
-                        </p>
-                      ))}
-                    </div>
-                  )}
-                </div>
+                {(item.title || item.description || (item.tags && item.tags.length > 0)) && (
+                  <div className="flex flex-1 flex-col gap-2.5 p-6 pt-0 md:p-7 md:pt-0">
+                    {item.title && (
+                      <h3 className="font-[family-name:var(--font-heading)] text-lg md:text-xl font-light tracking-tight text-foreground uppercase">
+                        {item.title}
+                      </h3>
+                    )}
+                    {item.description && (
+                      <p className="text-xs md:text-sm text-foreground/60 leading-relaxed">
+                        {item.description}
+                      </p>
+                    )}
+                    {item.tags && item.tags.length > 0 && (
+                      <div className="mt-auto flex flex-wrap gap-2 pt-2">
+                        {item.tags.map((tag) => (
+                          <span key={tag} className="rounded-full border border-border bg-foreground/[0.04] px-3 py-1 text-xs font-mono text-foreground/75">
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                  </div>
                 )}
               </motion.li>
             ))}
