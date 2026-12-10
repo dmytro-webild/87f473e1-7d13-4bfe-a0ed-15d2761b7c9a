@@ -43,12 +43,12 @@ export default function Layout() {
               imageAlt: "Laboratory samples arrangement"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-red-liquid-assortment_23-2149481741.jpg",
-              imageAlt: "Laboratory glassware with red liquid assortment"
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-red-substance-arrangement_23-2149731499.jpg",
+              imageAlt: "Laboratory glassware with red substance arrangement"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg",
-              imageAlt: "View of laboratory test tube samples"
+              imageSrc: "https://img.b2bpic.net/free-photo/closeup-shot-test-tube-with-yellow-liquid-inside-beaker-white-surface_181624-39531.jpg",
+              imageAlt: "Closeup shot of a test tube with yellow liquid inside a beaker on a white surface"
             }
           ]}
           note="Send a sample to Nairobi lab"
