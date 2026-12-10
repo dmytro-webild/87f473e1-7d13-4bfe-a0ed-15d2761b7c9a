@@ -2,6 +2,28 @@ import { type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import ContourLines from "@/components/kit/ContourLines";
 import HoverProjectList, { type HoverProjectListItem } from "@/components/showcase/HoverProjectList";
+import ParticleBento from "@/components/showcase/ParticleBento";
+
+const SECTOR_TESTING_ITEMS = [
+  {
+    title: "Agriculture testing",
+    description: "Soil fertility, NPK ratios, micronutrients, plant tissue, and pesticide residue assays for optimal crop yields.",
+    tags: ["Soil & NPK", "Crop Metals", "Pesticide Screen", "KEBS Ready"],
+    shape: "leaf" as const,
+  },
+  {
+    title: "Water quality testing",
+    description: "Comprehensive purity, COD/BOD effluent analysis, heavy metals, and microbiological safety for drinking & industrial water.",
+    tags: ["Potable Water", "Effluent & COD", "Heavy Metals", "Bacteriology"],
+    shape: "droplet" as const,
+  },
+  {
+    title: "Oil & lubricant testing",
+    description: "Flash point, viscosity, dielectric breakdown, TAN/TBN, and wear metal screening for industrial & transformer oils.",
+    tags: ["Viscosity & Flash", "TAN / TBN Assay", "Dielectric Test", "Wear Metals"],
+    shape: "oil" as const,
+  },
+];
 
 type Button = { text: string; href: string };
 type Stat = { value: number; decimals?: number; suffix?: string; label: string };
@@ -194,6 +216,26 @@ export default function ProductCarAeroScroll({
             ariaLabel="Laboratory Testing Services"
           />
         </Reveal>
+
+        {/* Specialized Sector Service Grid */}
+        <div className="pt-8 border-t border-border flex flex-col gap-6">
+          <Reveal>
+            <div className="flex items-center gap-2.5 mb-1">
+              <div aria-hidden="true" className="size-1.5 rounded-full bg-accent" />
+              <p className="text-[length:var(--text-small)] font-bold uppercase tracking-[0.08em] text-accent">SPECIALIZED SECTORS</p>
+            </div>
+            <h3 className="text-2xl md:text-3xl font-light tracking-tight uppercase font-[family-name:var(--font-heading)]">
+              Agriculture, Water & Oil <strong className="font-light text-accent">Testing</strong>
+            </h3>
+          </Reveal>
+          <Reveal>
+            <ParticleBento
+              items={SECTOR_TESTING_ITEMS}
+              className="px-0 py-4 md:px-0 md:py-6 bg-transparent"
+              ariaLabel="Agriculture, Water and Oil Testing Services"
+            />
+          </Reveal>
+        </div>
 
         {/* Analytical Process Steps */}
         {steps && steps.length > 0 && (
