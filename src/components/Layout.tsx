@@ -1,8 +1,37 @@
+import { useEffect, useState } from "react";
 import { Outlet } from "react-router-dom";
 import NavbarStackedWordmark from "@/components/navbars/NavbarStackedWordmark";
 import FooterSignaturePanel from "@/components/sections/footer/FooterSignaturePanel";
+import SampleModal from "@/components/ui/SampleModal";
 
 export default function Layout() {
+  const [sampleModalOpen, setSampleModalOpen] = useState(false);
+
+  const sampleAction = {
+    text: "Send a sample",
+    href: "mailto:?subject=Sample%20Testing%20Intake%20-%20Wasi%20Chemistry",
+    onClick: (e: React.MouseEvent<HTMLAnchorElement>) => {
+      e.preventDefault();
+      setSampleModalOpen(true);
+    },
+  };
+
+  useEffect(() => {
+    const handleClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
+      const clickable = target?.closest("a, button");
+      if (!clickable) return;
+      const text = clickable.textContent?.trim().toLowerCase() || "";
+      const href = clickable.getAttribute("href") || "";
+      if (text.includes("send a sample") || href === "#sample" || href === "#contact-sample") {
+        e.preventDefault();
+        setSampleModalOpen(true);
+      }
+    };
+    document.addEventListener("click", handleClick);
+    return () => document.removeEventListener("click", handleClick);
+  }, []);
+
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground">
       <header data-webild-section="Header">
@@ -11,10 +40,7 @@ export default function Layout() {
           brandLast="CHEMISTRY"
           badge="WCS"
           badgeNote="Nairobi Chemistry Lab"
-          button={{
-            text: "Send a sample",
-            href: "#footer"
-          }}
+          button={sampleAction}
           links={[
             {
               text: "Home",
@@ -104,10 +130,7 @@ export default function Layout() {
               href: "#gallery"
             }
           ]}
-          highlight={{
-            text: "Send a sample",
-            href: "#hero"
-          }}
+          highlight={sampleAction}
           followLabel="Follow on"
           socials={[
             {
@@ -123,10 +146,7 @@ export default function Layout() {
               href: "https://whatsapp.com"
             }
           ]}
-          primaryButton={{
-            text: "Send a sample",
-            href: "#hero"
-          }}
+          primaryButton={sampleAction}
           legal="© 2026 Wasi Chemistry Solutions. All rights reserved"
           legalLinks={[
             {
@@ -140,6 +160,7 @@ export default function Layout() {
           ]}
         />
       </footer>
+      <SampleModal open={sampleModalOpen} onClose={() => setSampleModalOpen(false)} />
     </div>
   );
 }

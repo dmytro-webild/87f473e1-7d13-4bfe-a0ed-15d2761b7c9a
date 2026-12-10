@@ -4,7 +4,7 @@ import Media from "@/components/kit/Media";
 import WordmarkMarquee, { type Wordmark } from "@/components/kit/WordmarkMarquee";
 import { SIGNATURE_PATH } from "@/components/kit/racingPaths";
 
-type Link = { text: string; href: string };
+type Link = { text: string; href: string; onClick?: (e: React.MouseEvent<HTMLAnchorElement>) => void };
 
 type FooterSignaturePanelProps = {
   title?: string;
@@ -44,7 +44,7 @@ const Column = ({ label, links, highlight, side, delay }: { label: string; links
         </a>
       ))}
       {highlight && (
-        <a href={highlight.href} className="mt-[1.4rem] font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] uppercase leading-[1.12] text-accent [font-stretch:100%]">
+        <a href={highlight.href} onClick={highlight.onClick} className="mt-[1.4rem] font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] uppercase leading-[1.12] text-accent [font-stretch:100%]">
           {highlight.text}
         </a>
       )}
@@ -130,7 +130,7 @@ export default function FooterSignaturePanel({
         <Column label={followLabel} links={socials} side="right-[6vw]" delay={0.28} />
         {marquee.length > 0 && <WordmarkMarquee items={marquee} run="46s" className="absolute inset-x-0 bottom-[6.5rem] z-[1] text-deep-foreground/70" />}
         {primaryButton && (
-          <a href={primaryButton.href} className="btn-primary absolute bottom-[1.6rem] left-1/2 z-[4] !h-14 -translate-x-1/2 !whitespace-normal !px-[1.6rem] text-[0.9375rem]">
+          <a href={primaryButton.href} onClick={primaryButton.onClick} className="btn-primary absolute bottom-[1.6rem] left-1/2 z-[4] !h-14 -translate-x-1/2 !whitespace-normal !px-[1.6rem] text-[0.9375rem]">
             <p className="btn-label">{primaryButton.text}</p>
             <p aria-hidden="true">↗</p>
           </a>
