@@ -51,12 +51,12 @@ const clip = {
 
 export default function GalleryScatterRun({
   items = [
-    { title: "Weighing and moisture", imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg", imageAlt: "Still life world science day chemistry arrangement" },
-    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg", imageAlt: "World science day research composition" },
-    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg", imageAlt: "Research and innovation items for world science day celebration" },
-    { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg", imageAlt: "Top view world science day arrangement" },
+    { title: "Weighing and moisture", imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg?_wi=2", imageAlt: "Still life world science day chemistry arrangement" },
+    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg?_wi=1", imageAlt: "World science day research composition" },
+    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg?_wi=1", imageAlt: "Research and innovation items for world science day celebration" },
+    { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg?_wi=1", imageAlt: "Top view world science day arrangement" },
     { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-containing-colored-liquids-assortment_23-2149510757.jpg", imageAlt: "Lab glassware containing colored liquids assortment" },
-    { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg", imageAlt: "Stability chamber sample testing flasks" },
+    { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=2", imageAlt: "Stability chamber sample testing flasks" },
   ],
   quote = ["Test it. Trust it.", "Every sample, every batch,", "a clear answer."],
   quoteAccents = ["Trust", "sample", "answer"],
