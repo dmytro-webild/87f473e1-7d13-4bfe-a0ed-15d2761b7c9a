@@ -26,11 +26,11 @@ export default function MetricsTrackDraw({
   title = "NAIROBI",
   titleAccent = "LAB",
   trackPath = SPA_TRACK,
-  counter = { label: "Turnaround", to: 24, decimals: 0, suffix: "h" },
+  counter = undefined,
   items = [
     { label: "Services", value: "6" },
     { label: "Sectors", value: "6" },
-    { label: "Accuracy", value: "99.9%" },
+    { label: "Quality focus", value: "100%" },
   ],
   className = "",
 }: MetricsTrackDrawProps) {

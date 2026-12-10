@@ -63,18 +63,13 @@ const Row = ({ items, back, shift, className }: { items: string[]; back?: boolea
 
 export default function HeroPortraitHelmetZoom({
   title = "WASI CHEMISTRY",
-  maps = {
-    diffuse: `${BUCKET}/person-diffuse.webp`,
-    depth: `${BUCKET}/person-depth.webp`,
-    alpha: `${BUCKET}/person-alpha.webp`,
-    normal: `${BUCKET}/person-normal.webp`,
-  },
-  helmetSrc = `${BUCKET}/helmet.glb`,
+  maps = undefined,
+  helmetSrc = undefined,
   noiseSrc = `${BUCKET}/noise.webp`,
   environmentSrc = `${BUCKET}/studio-light.hdr`,
-  imageSrc = `${BUCKET}/driver-portrait-1600.webp`,
-  imageAlt = "Laboratory glassware holding red liquid",
-  card = { label: "NOW TESTING", title: "SAMPLE INTAKE OPEN", number: "WCS", lines: ["NAIROBI LAB", "KENYA"], mapSrc: `${BUCKET}/circuit-spa.webp`, mapAlt: "Conical flask outline" },
+  imageSrc = "https://img.b2bpic.net/free-photo/chemical-reaction-with-dry-ice-red-liquid-laboratory-jar_1308-189136.jpg",
+  imageAlt = "Dark dramatic photo of laboratory glassware holding red liquid solution",
+  card = { label: "NOW TESTING", title: "SAMPLE INTAKE OPEN", number: "WCS", lines: ["NAIROBI LAB", "KENYA"], mapSrc: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 120'%3E%3Cpath d='M 38 4 H 62 V 46 A 34 34 0 1 1 38 46 Z' fill='black'/%3E%3C/svg%3E", mapAlt: "Conical flask silhouette" },
   rowTop = ["Test it. Trust it."],
   rowBottom = ["Nairobi Chemistry Lab", "Quality & Compliance"],
   caption = "Wasi Chemistry Solutions",

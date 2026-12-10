@@ -51,12 +51,12 @@ const clip = {
 
 export default function GalleryScatterRun({
   items = [
-    { title: "Weighing and moisture", imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp?_wi=1", imageAlt: "analytical balance laboratory scale sample weighing" },
-    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/lab-doctor-performing-medical-exam-urine_23-2149371988.jpg", imageAlt: "Lab doctor performing medical exam of urine" },
-    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/front-view-young-female-chemist-white-suit-front-table-working-with-colorful-solutions_140725-19334.jpg", imageAlt: "Front view of young female chemist in white suit in front of table working with colorful solutions" },
-    { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg", imageAlt: "View of laboratory test tube samples" },
-    { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/portrait-diverse-women-together_23-2151682128.jpg?_wi=2", imageAlt: "Portrait of diverse women together" },
-    { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/closeup-specialist-researcher-putting-solution-transparent-test-tubes-working-vaccine-development-microbiological-experiment-microbiology-laboratory-with-medical-equipment_482257-29923.jpg", imageAlt: "Closeup of specialist researcher putting solution in transparent test tubes working at vaccine development during microb" },
+    { title: "Weighing and moisture", imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-arrangement_23-2149132654.jpg", imageAlt: "Analytical balance and laboratory equipment" },
+    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744727.jpg", imageAlt: "pH meter and conductivity probe testing liquid solution" },
+    { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg", imageAlt: "Titration equipment and chemical solutions in laboratory" },
+    { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg", imageAlt: "Acid digestion test tube samples in laboratory fume hood" },
+    { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg", imageAlt: "ICP-OES spectrometer instrument for heavy metals analysis" },
+    { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg", imageAlt: "Stability chamber sample testing flasks" },
   ],
   quote = ["Test it. Trust it.", "Every sample, every batch,", "a clear answer."],
   quoteAccents = ["Trust", "sample", "answer"],

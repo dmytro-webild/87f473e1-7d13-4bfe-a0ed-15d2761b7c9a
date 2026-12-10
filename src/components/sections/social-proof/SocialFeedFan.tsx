@@ -51,13 +51,13 @@ export default function SocialFeedFan({
   title = "Follow Wasi",
   titleAccent = "Chemistry",
   items = [
-    { imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-woman-wearing-goggles_23-2148581881.jpg", imageAlt: "Medium shot woman wearing goggles", href: "https://linkedin.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744705.jpg", imageAlt: "Laboratory glassware and testing supplies", href: "https://linkedin.com" },
     { imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744727.jpg", imageAlt: "Laboratory supplies for medical work", href: "https://linkedin.com" },
-    { imageSrc: "https://img.b2bpic.net/free-photo/side-view-female-scientist-looking-lab-substance_23-2148492027.jpg", imageAlt: "Side view of female scientist looking at lab substance", href: "https://instagram.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg", imageAlt: "View of laboratory test tube samples", href: "https://instagram.com" },
     { imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg", imageAlt: "Lab glassware with blue and red liquid arrangement", href: "https://instagram.com" },
-    { imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-doctor-holding-smartphone_23-2149726942.jpg", imageAlt: "Medium shot doctor holding smartphone", href: "https://linkedin.com" },
-    { imageSrc: "https://img.b2bpic.net/free-photo/doctor-with-stethoscope-tablet_23-2148168464.jpg", imageAlt: "Doctor with a stethoscope and a tablet", href: "https://whatsapp.com" },
-    { imageSrc: "https://img.b2bpic.net/free-photo/woman-looking-tube-close-up_23-2148969961.jpg", imageAlt: "Woman looking at tube close up", href: "https://whatsapp.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/chemical-reaction-with-dry-ice-red-liquid-laboratory-jar_1308-189136.jpg", imageAlt: "Chemical reaction with dry ice and red liquid", href: "https://linkedin.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg", imageAlt: "World science day research composition", href: "https://whatsapp.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg", imageAlt: "Chemistry flasks row with colorful liquids", href: "https://whatsapp.com" },
   ],
   description = "Follow Wasi Chemistry on social media and messaging",
   links = [
