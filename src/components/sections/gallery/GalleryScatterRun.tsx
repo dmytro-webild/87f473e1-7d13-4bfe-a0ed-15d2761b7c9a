@@ -51,11 +51,11 @@ const clip = {
 
 export default function GalleryScatterRun({
   items = [
-    { title: "Weighing and moisture", imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp", imageAlt: "analytical balance laboratory scale sample weighing" },
+    { title: "Weighing and moisture", imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp?_wi=1", imageAlt: "analytical balance laboratory scale sample weighing" },
     { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/lab-doctor-performing-medical-exam-urine_23-2149371988.jpg", imageAlt: "Lab doctor performing medical exam of urine" },
     { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/front-view-young-female-chemist-white-suit-front-table-working-with-colorful-solutions_140725-19334.jpg", imageAlt: "Front view of young female chemist in white suit in front of table working with colorful solutions" },
     { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg", imageAlt: "View of laboratory test tube samples" },
-    { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/portrait-diverse-women-together_23-2151682128.jpg", imageAlt: "Portrait of diverse women together" },
+    { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/portrait-diverse-women-together_23-2151682128.jpg?_wi=2", imageAlt: "Portrait of diverse women together" },
     { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/closeup-specialist-researcher-putting-solution-transparent-test-tubes-working-vaccine-development-microbiological-experiment-microbiology-laboratory-with-medical-equipment_482257-29923.jpg", imageAlt: "Closeup of specialist researcher putting solution in transparent test tubes working at vaccine development during microb" },
   ],
   quote = ["Test it. Trust it.", "Every sample, every batch,", "a clear answer."],
