@@ -52,7 +52,7 @@ const clip = {
 export default function GalleryScatterRun({
   items = [
     { title: "Weighing and moisture", imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg?_wi=2", imageAlt: "Still life world science day chemistry arrangement" },
-    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-green-liquid-assortment_23-2149481744.jpg", imageAlt: "Laboratory pH and conductivity testing glassware" },
+    { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/laboratory-glassware-with-colorful-substance-assortment_23-2149510786.jpg", imageAlt: "Laboratory glassware with colorful substance assortment" },
     { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg?_wi=1", imageAlt: "Research and innovation items for world science day celebration" },
     { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg?_wi=1", imageAlt: "Top view world science day arrangement" },
     { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-containing-colored-liquids-assortment_23-2149510757.jpg", imageAlt: "Lab glassware containing colored liquids assortment" },
