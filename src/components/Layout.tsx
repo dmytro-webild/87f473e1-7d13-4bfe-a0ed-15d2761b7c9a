@@ -35,16 +35,16 @@ export default function Layout() {
           ]}
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-arrangement_23-2149132654.jpg",
-              imageAlt: "Still life science arrangement in laboratory"
+              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg",
+              imageAlt: "Still life world science day chemistry arrangement"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744705.jpg",
-              imageAlt: "Laboratory supplies for medical work"
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg",
+              imageAlt: "Laboratory samples arrangement"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/chemical-reaction-with-dry-ice-red-liquid-laboratory-jar_1308-189136.jpg",
-              imageAlt: "Chemical Reaction with Dry Ice and Red Liquid in Laboratory Jar"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg",
+              imageAlt: "Portrait of a smiling young male scientist"
             },
             {
               imageSrc: "https://img.b2bpic.net/free-photo/colorful-various-cocktails-glasses_1150-38053.jpg",
