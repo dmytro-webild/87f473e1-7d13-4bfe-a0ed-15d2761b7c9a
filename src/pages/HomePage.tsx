@@ -65,7 +65,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="product" data-webild-section="ProductCarAeroScroll" data-webild-section-id="ProductCarAeroScroll-1" data-section="product" data-scene>
+      <div id="product" data-webild-section="ProductCarAeroScroll" data-webild-section-id="ProductCarAeroScroll-1" data-section="product">
         <ProductCarAeroScroll
           title="WCS-26"
           titleAccent="THE SAMPLE"
