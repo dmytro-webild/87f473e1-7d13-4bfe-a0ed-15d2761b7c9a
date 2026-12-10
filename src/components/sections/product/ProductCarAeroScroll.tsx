@@ -38,7 +38,6 @@ type ProductCarAeroScrollProps = {
   className?: string;
 };
 
-const BUCKET = "https://storage.googleapis.com/webild/default/templates/racing-driver";
 const EASE = [0.16, 1, 0.3, 1] as const;
 const AERO: CarPose[] = [
   { pos: [4.5, 6.0, 8.2], tgt: [-0.6, 0.3, 0], fov: 32, aero: 1, wind: 0.5 },
@@ -172,7 +171,6 @@ export default function ProductCarAeroScroll({
     { value: 6, suffix: "", label: "Services" },
     { value: 6, suffix: "", label: "Sectors" },
     { value: 100, suffix: "%", label: "Quality focus" },
-    { value: 24, suffix: "h", label: "Intake response" },
   ],
   aeroLabel = "Analytical process",
   aeroTitle = "Where the test",
@@ -190,7 +188,7 @@ export default function ProductCarAeroScroll({
   credit = "",
   media = "model",
   modelSrc = "beaker",
-  productImageSrc = `${BUCKET}/race-car-front-1600.webp`,
+  productImageSrc = "https://img.b2bpic.net/free-photo/chemical-reaction-with-dry-ice-red-liquid-laboratory-jar_1308-189136.jpg",
   productImageAlt = "3D glass beaker with red liquid",
   className = "",
 }: ProductCarAeroScrollProps) {

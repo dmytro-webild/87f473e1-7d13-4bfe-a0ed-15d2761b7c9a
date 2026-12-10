@@ -19,8 +19,8 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroPortraitHelmetZoom" data-webild-section-id="HeroPortraitHelmetZoom-1" data-section="hero">
         <HeroPortraitHelmetZoom
           title="WASI CHEMISTRY"
-          imageSrc="https://img.b2bpic.net/free-photo/horizontal-science-banner-with-glass-containers_23-2149495022.jpg"
-          imageAlt="Horizontal science banner with glass containers"
+          imageSrc="https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg"
+          imageAlt="Portrait of a smiling young male scientist"
           card={{
             label: "NOW TESTING",
             title: "SAMPLE INTAKE OPEN",
@@ -29,8 +29,8 @@ export default function HomePage() {
               "NAIROBI LAB",
               "KENYA"
             ],
-            mapSrc: "https://img.b2bpic.net/free-photo/vertical-closeup-dropper-with-blue-liquid-erlenmeyer-flask-yellow-liquid-blue-surface_181624-41719.jpg",
-            mapAlt: "Vertical closeup of dropper with blue liquid over Erlenmeyer flask yellow liquid on blue surface"
+            mapSrc: FLASK_MASK,
+            mapAlt: "Conical flask silhouette"
           }}
           rowTop={[
             "Test it. Trust it."
@@ -48,12 +48,6 @@ export default function HomePage() {
           label="NOW TESTING · SAMPLE INTAKE OPEN"
           title="NAIROBI"
           titleAccent="LAB"
-          counter={{
-            label: "Turnaround",
-            to: 24,
-            decimals: 0,
-            suffix: "h"
-          }}
           items={[
             {
               label: "Services",
@@ -64,8 +58,8 @@ export default function HomePage() {
               value: "6"
             },
             {
-              label: "Accuracy",
-              value: "99.9%"
+              label: "Quality focus",
+              value: "100%"
             }
           ]}
         />
@@ -101,11 +95,6 @@ export default function HomePage() {
               value: 100,
               suffix: "%",
               label: "Quality focus"
-            },
-            {
-              value: 24,
-              suffix: "h",
-              label: "Intake response"
             }
           ]}
           aeroLabel="Analytical process"
@@ -133,8 +122,8 @@ export default function HomePage() {
           credit=""
           media="model"
           modelSrc="beaker"
-          productImageSrc="https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp"
-          productImageAlt="glass beaker with red chemical liquid"
+          productImageSrc="https://img.b2bpic.net/free-photo/chemical-reaction-with-dry-ice-red-liquid-laboratory-jar_1308-189136.jpg"
+          productImageAlt="3D glass beaker with red chemical liquid"
         />
       </div>
 
@@ -143,33 +132,33 @@ export default function HomePage() {
           items={[
             {
               title: "Weighing and moisture",
-              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-arrangement_23-2149132654.jpg",
-              imageAlt: "Still life world science day arrangement"
+              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg",
+              imageAlt: "Still life world science day chemistry arrangement"
             },
             {
               title: "pH and conductivity",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp?_wi=2",
-              imageAlt: "pH meter and conductivity probe testing liquid solution"
+              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg",
+              imageAlt: "World science day research composition"
             },
             {
               title: "Titration",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp?_wi=3",
-              imageAlt: "chemist performing burette titration experiment in lab"
+              imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg",
+              imageAlt: "Research and innovation items for world science day celebration"
             },
             {
               title: "Acid digestion",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp?_wi=4",
-              imageAlt: "fume hood acid digestion of chemical samples"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg",
+              imageAlt: "Top view world science day arrangement"
             },
             {
               title: "Heavy metals by ICP-OES",
-              imageSrc: "photo://ICP-OES spectrometer instrument in chemical laboratory",
-              imageAlt: "Heavy metals analysis by ICP-OES"
+              imageSrc: "https://img.b2bpic.net/free-photo/horizontal-science-banner-with-glass-containers_23-2149495022.jpg",
+              imageAlt: "ICP-OES spectrometer instrument for heavy metals analysis"
             },
             {
               title: "Stability at 40 C and 75% RH",
-              imageSrc: "photo://stability chamber temperature humidity testing sample bottles",
-              imageAlt: "Stability chamber testing"
+              imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg",
+              imageAlt: "Stability chamber sample testing flasks"
             }
           ]}
           quote={[
@@ -235,38 +224,38 @@ export default function HomePage() {
           titleAccent="Chemistry"
           items={[
             {
-              imageSrc: "photo://chemist working in modern chemistry laboratory with glass flask",
-              imageAlt: "Chemist working with liquid sample",
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg",
+              imageAlt: "Laboratory samples arrangement",
               href: "https://linkedin.com"
             },
             {
-              imageSrc: "photo://laboratory analytical testing instruments and sample bottles",
-              imageAlt: "Laboratory analytical testing instruments",
+              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg",
+              imageAlt: "World science day research composition",
               href: "https://linkedin.com"
             },
             {
-              imageSrc: "photo://chemist performing titration experiment in laboratory",
-              imageAlt: "Titration analysis",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg",
+              imageAlt: "Top view world science day arrangement",
               href: "https://instagram.com"
             },
             {
-              imageSrc: "photo://laboratory glassware with vibrant red liquid solutions",
-              imageAlt: "Laboratory glassware with red liquid",
+              imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg",
+              imageAlt: "Research and innovation items for world science day celebration",
               href: "https://instagram.com"
             },
             {
-              imageSrc: "photo://fume hood chemical digestion of samples",
-              imageAlt: "Fume hood acid digestion",
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg",
+              imageAlt: "Portrait of a smiling young male scientist",
               href: "https://linkedin.com"
             },
             {
-              imageSrc: "photo://ICP-OES spectrometer instrument in chemical testing lab",
-              imageAlt: "Heavy metals testing instrument",
+              imageSrc: "https://img.b2bpic.net/free-photo/human-hand-making-turkish-coffee-sand-caf_23-2148209257.jpg",
+              imageAlt: "Human hand making turkish coffee on sand in caf�",
               href: "https://whatsapp.com"
             },
             {
-              imageSrc: "photo://chemist inspecting sample bottle in laboratory",
-              imageAlt: "Chemist inspecting sample bottle",
+              imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg",
+              imageAlt: "Chemistry flasks in laboratory",
               href: "https://whatsapp.com"
             }
           ]}
