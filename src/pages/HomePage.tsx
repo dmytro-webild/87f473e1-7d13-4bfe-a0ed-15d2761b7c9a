@@ -19,8 +19,8 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroPortraitHelmetZoom" data-webild-section-id="HeroPortraitHelmetZoom-1" data-section="hero">
         <HeroPortraitHelmetZoom
           title="WASI CHEMISTRY"
-          imageSrc="photo://dramatic dark photo of laboratory glassware holding red liquid"
-          imageAlt="Laboratory glassware holding red liquid"
+          imageSrc="https://img.b2bpic.net/free-photo/horizontal-science-banner-with-glass-containers_23-2149495022.jpg"
+          imageAlt="Horizontal science banner with glass containers"
           card={{
             label: "NOW TESTING",
             title: "SAMPLE INTAKE OPEN",
@@ -29,8 +29,8 @@ export default function HomePage() {
               "NAIROBI LAB",
               "KENYA"
             ],
-            mapSrc: "photo://conical flask laboratory equipment",
-            mapAlt: "Conical flask outline"
+            mapSrc: "https://img.b2bpic.net/free-photo/vertical-closeup-dropper-with-blue-liquid-erlenmeyer-flask-yellow-liquid-blue-surface_181624-41719.jpg",
+            mapAlt: "Vertical closeup of dropper with blue liquid over Erlenmeyer flask yellow liquid on blue surface"
           }}
           rowTop={[
             "Test it. Trust it."
@@ -133,8 +133,8 @@ export default function HomePage() {
           credit=""
           media="model"
           modelSrc="beaker"
-          productImageSrc="photo://glass beaker with red chemical liquid"
-          productImageAlt="3D glass beaker with red liquid"
+          productImageSrc="https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp"
+          productImageAlt="glass beaker with red chemical liquid"
         />
       </div>
 
@@ -143,23 +143,23 @@ export default function HomePage() {
           items={[
             {
               title: "Weighing and moisture",
-              imageSrc: "photo://analytical balance laboratory scale sample weighing",
-              imageAlt: "Weighing and moisture testing"
+              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-arrangement_23-2149132654.jpg",
+              imageAlt: "Still life world science day arrangement"
             },
             {
               title: "pH and conductivity",
-              imageSrc: "photo://pH meter and conductivity probe testing liquid solution",
-              imageAlt: "pH and conductivity testing"
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp",
+              imageAlt: "pH meter and conductivity probe testing liquid solution"
             },
             {
               title: "Titration",
-              imageSrc: "photo://chemist performing burette titration experiment in lab",
-              imageAlt: "Burette titration"
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp",
+              imageAlt: "chemist performing burette titration experiment in lab"
             },
             {
               title: "Acid digestion",
-              imageSrc: "photo://fume hood acid digestion of chemical samples",
-              imageAlt: "Acid digestion"
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp",
+              imageAlt: "fume hood acid digestion of chemical samples"
             },
             {
               title: "Heavy metals by ICP-OES",
