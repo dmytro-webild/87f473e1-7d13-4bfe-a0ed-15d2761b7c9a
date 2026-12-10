@@ -19,8 +19,8 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroPortraitHelmetZoom" data-webild-section-id="HeroPortraitHelmetZoom-1" data-section="hero">
         <HeroPortraitHelmetZoom
           title="WASI CHEMISTRY"
-          imageSrc="https://img.b2bpic.net/free-photo/chemical-reaction-with-dry-ice-red-liquid-laboratory-jar_1308-189136.jpg"
-          imageAlt="Dark dramatic photo of laboratory glassware holding red liquid solution"
+          imageSrc="https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg"
+          imageAlt="Portrait of a smiling young male scientist"
           card={{
             label: "NOW TESTING",
             title: "SAMPLE INTAKE OPEN",
@@ -132,23 +132,23 @@ export default function HomePage() {
           items={[
             {
               title: "Weighing and moisture",
-              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-arrangement_23-2149132654.jpg",
-              imageAlt: "Analytical balance and laboratory equipment"
+              imageSrc: "https://img.b2bpic.net/free-photo/still-life-world-science-day-chemistry-arrangement_23-2149132697.jpg",
+              imageAlt: "Still life world science day chemistry arrangement"
             },
             {
               title: "pH and conductivity",
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744727.jpg",
-              imageAlt: "pH meter and conductivity probe testing liquid solution"
+              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg",
+              imageAlt: "World science day research composition"
             },
             {
               title: "Titration",
-              imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg",
-              imageAlt: "Titration equipment and chemical solutions in laboratory"
+              imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg",
+              imageAlt: "Research and innovation items for world science day celebration"
             },
             {
               title: "Acid digestion",
-              imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg",
-              imageAlt: "Acid digestion test tube samples in laboratory fume hood"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg",
+              imageAlt: "Top view world science day arrangement"
             },
             {
               title: "Heavy metals by ICP-OES",
@@ -224,28 +224,28 @@ export default function HomePage() {
           titleAccent="Chemistry"
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744705.jpg",
-              imageAlt: "Laboratory glassware and testing supplies",
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-samples-arrangement_23-2151134947.jpg",
+              imageAlt: "Laboratory samples arrangement",
               href: "https://linkedin.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744727.jpg",
-              imageAlt: "Laboratory analytical testing instruments",
+              imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg",
+              imageAlt: "World science day research composition",
               href: "https://linkedin.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg",
-              imageAlt: "View of laboratory test tube samples",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-world-science-day-arrangement_23-2149112648.jpg",
+              imageAlt: "Top view world science day arrangement",
               href: "https://instagram.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg",
-              imageAlt: "Lab glassware with blue and red liquid arrangement",
+              imageSrc: "https://img.b2bpic.net/free-photo/research-innovation-items-world-science-day-celebration_23-2151812421.jpg",
+              imageAlt: "Research and innovation items for world science day celebration",
               href: "https://instagram.com"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/chemical-reaction-with-dry-ice-red-liquid-laboratory-jar_1308-189136.jpg",
-              imageAlt: "Chemical reaction with dry ice and red liquid",
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-male-scientist_171337-5172.jpg",
+              imageAlt: "Portrait of a smiling young male scientist",
               href: "https://linkedin.com"
             },
             {
