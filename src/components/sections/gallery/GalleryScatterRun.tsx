@@ -55,7 +55,7 @@ export default function GalleryScatterRun({
     { title: "pH and conductivity", imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744727.jpg", imageAlt: "pH meter and conductivity probe testing liquid solution" },
     { title: "Titration", imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg", imageAlt: "Titration equipment and chemical solutions in laboratory" },
     { title: "Acid digestion", imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg", imageAlt: "Acid digestion test tube samples in laboratory fume hood" },
-    { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg", imageAlt: "ICP-OES spectrometer instrument for heavy metals analysis" },
+    { title: "Heavy metals by ICP-OES", imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-containing-colored-liquids-assortment_23-2149510757.jpg", imageAlt: "Lab glassware containing colored liquids assortment" },
     { title: "Stability at 40 C and 75% RH", imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg", imageAlt: "Stability chamber sample testing flasks" },
   ],
   quote = ["Test it. Trust it.", "Every sample, every batch,", "a clear answer."],
