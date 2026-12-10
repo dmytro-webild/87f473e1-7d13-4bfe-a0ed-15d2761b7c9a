@@ -56,8 +56,8 @@ export default function FooterSignaturePanel({
   title = "TEST IT.",
   titleAccent = "TRUST IT.",
   signaturePath = SIGNATURE_PATH,
-  imageSrc = "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg?_wi=1",
-  imageAlt = "Chemistry flasks with colorful chemical solutions",
+  imageSrc = "https://img.b2bpic.net/free-photo/front-view-female-doctor-white-medical-suit-working-writing-white-space_140725-84174.jpg",
+  imageAlt = "Front view female doctor in white medical suit working and writing on white space",
   pagesLabel = "Services",
   pages = [
     { text: "Laboratory testing", href: "#product" },
