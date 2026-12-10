@@ -6,73 +6,66 @@ import SocialProofBrushMarquee from "@/components/sections/social-proof/SocialPr
 import SocialFeedFan from "@/components/sections/social-proof/SocialFeedFan";
 import LoaderHelmetFill from "@/components/loaders/LoaderHelmetFill";
 
+const FLASK_MASK = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 120'%3E%3Cpath d='M 38 4 H 62 V 46 A 34 34 0 1 1 38 46 Z' fill='black'/%3E%3C/svg%3E";
+
 export default function HomePage() {
   return (
     <>
       <LoaderHelmetFill
-        brand="Lewis Hamilton"
-        maskSrc="https://storage.googleapis.com/webild/default/templates/racing-driver/helmet-mask.png"
+        brand="WASI CHEMISTRY SOLUTIONS"
+        maskSrc={FLASK_MASK}
       />
 
       <div id="hero" data-webild-section="HeroPortraitHelmetZoom" data-webild-section-id="HeroPortraitHelmetZoom-1" data-section="hero">
         <HeroPortraitHelmetZoom
-          title="Lewis Hamilton"
-          maps={{
-            diffuse: "https://storage.googleapis.com/webild/default/templates/racing-driver/person-diffuse.webp",
-            depth: "https://storage.googleapis.com/webild/default/templates/racing-driver/person-depth.webp",
-            alpha: "https://storage.googleapis.com/webild/default/templates/racing-driver/person-alpha.webp",
-            normal: "https://storage.googleapis.com/webild/default/templates/racing-driver/person-normal.webp"
-          }}
-          helmetSrc="https://storage.googleapis.com/webild/default/templates/racing-driver/helmet.glb"
-          noiseSrc="https://storage.googleapis.com/webild/default/templates/racing-driver/noise.webp"
-          environmentSrc="https://storage.googleapis.com/webild/default/templates/racing-driver/studio-light.hdr"
-          imageSrc="https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp"
-          imageAlt="Lewis Hamilton portrait"
+          title="WASI CHEMISTRY"
+          imageSrc="photo://dramatic dark photo of laboratory glassware holding red liquid"
+          imageAlt="Laboratory glassware holding red liquid"
           card={{
-            label: "Next race",
-            title: "Belgian GP",
-            number: "44",
+            label: "NOW TESTING",
+            title: "SAMPLE INTAKE OPEN",
+            number: "WCS",
             lines: [
-              "Scuderia Ferrari",
-              "since 2025"
+              "NAIROBI LAB",
+              "KENYA"
             ],
-            mapSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/circuit-spa.webp",
-            mapAlt: "Spa-Francorchamps circuit layout"
+            mapSrc: "photo://conical flask laboratory equipment",
+            mapAlt: "Conical flask outline"
           }}
           rowTop={[
-            "Still I rise"
+            "Test it. Trust it."
           ]}
           rowBottom={[
-            "Seven-time world champion",
-            "Scuderia Ferrari HP"
+            "Nairobi Chemistry Lab",
+            "Quality & Compliance"
           ]}
-          caption="Message from Lewis"
+          caption="Wasi Chemistry Solutions"
         />
       </div>
 
       <div id="metrics" data-webild-section="MetricsTrackDraw" data-webild-section-id="MetricsTrackDraw-1" data-section="metrics">
         <MetricsTrackDraw
-          label="Next race · Round 13"
-          title="Spa"
-          titleAccent="Francorchamps"
+          label="NOW TESTING · SAMPLE INTAKE OPEN"
+          title="NAIROBI"
+          titleAccent="LAB"
           counter={{
-            label: "Distance",
-            to: 7.004,
-            decimals: 3,
-            suffix: "km"
+            label: "Turnaround",
+            to: 24,
+            decimals: 0,
+            suffix: "h"
           }}
           items={[
             {
-              label: "Turns",
-              value: "19"
+              label: "Services",
+              value: "6"
             },
             {
-              label: "Race laps",
-              value: "44"
+              label: "Sectors",
+              value: "6"
             },
             {
-              label: "Lap record",
-              value: "1:46.286"
+              label: "Accuracy",
+              value: "99.9%"
             }
           ]}
         />
@@ -80,70 +73,68 @@ export default function HomePage() {
 
       <div id="product" data-webild-section="ProductCarAeroScroll" data-webild-section-id="ProductCarAeroScroll-1" data-section="product" data-scene>
         <ProductCarAeroScroll
-          title="SF-26"
-          titleAccent="Forty-four"
-          description="Ferrari's 2026 challenger. New rules, a new power unit, and a seven-time world champion in the cockpit."
+          title="WCS-26"
+          titleAccent="THE SAMPLE"
+          description="Every product has a question. Is it safe? Does it match its label? Will it last on the shelf? We find the answer in the lab."
           primaryButton={{
-            text: "Where the air hits",
+            text: "How we test",
             href: "#aero"
           }}
-          backWord="44"
-          introLabel="The idea"
-          introTitle="Built for a new"
-          introTitleAccent="era"
-          introDescription="For 2026 Formula 1 rewrote the rulebook: smaller, lighter cars, wings that move, and a power unit that is half electric. The SF-26 is Ferrari's answer."
+          backWord="WCS"
+          introLabel="In the lab"
+          introTitle="Precision quality and"
+          introTitleAccent="compliance"
+          introDescription="Every batch, formulation, and raw material undergoes rigorous analytical testing in our Nairobi facility to guarantee chemical purity and regulatory safety."
           statsLabel="By the numbers"
           stats={[
             {
-              value: 1000,
-              suffix: "PS",
-              label: "Power"
+              value: 6,
+              suffix: "",
+              label: "Services"
             },
             {
-              value: 2.6,
-              decimals: 1,
-              suffix: "s",
-              label: "0–100 km/h"
+              value: 6,
+              suffix: "",
+              label: "Sectors"
             },
             {
-              value: 350,
-              suffix: "km/h",
-              label: "Top speed"
-            },
-            {
-              value: 768,
-              suffix: "kg",
-              label: "Minimum weight"
-            },
-            {
-              value: 50,
+              value: 100,
               suffix: "%",
-              label: "Electric power"
+              label: "Quality focus"
+            },
+            {
+              value: 24,
+              suffix: "h",
+              label: "Intake response"
             }
           ]}
-          aeroLabel="Aerodynamics"
-          aeroTitle="Where the air"
+          aeroLabel="Analytical process"
+          aeroTitle="Where the test"
           aeroTitleAccent="hits"
           steps={[
             {
-              title: "Stagnation",
-              description: "At the front wing the air stops dead. The highest pressure on the whole car."
+              title: "Sample intake",
+              description: "Logged under strict chain of custody and prepared for targeted analytical methods."
             },
             {
-              title: "Over the halo",
-              description: "The flow speeds up over the cockpit and the airbox, feeding the engine and the rear of the car."
+              title: "In-lab testing",
+              description: "High-precision wet chemistry, ICP-OES, and titrations measure purity and compounds."
             },
             {
-              title: "The rear wing",
-              description: "In 2026 the wings move: closed for grip in the corners, open on the straights to shed drag."
+              title: "Certificate of analysis",
+              description: "Comprehensive reporting prepared for compliance and KEBS certification readiness."
             }
           ]}
-          legendLabel="In the tunnel"
-          credit="SF-26 model by vecarz (Sketchfab), CC BY-NC-SA 4.0"
+          legendLabel="In the lab"
+          speedLabel="services"
+          downforceLabel="sectors"
+          maxSpeed={6}
+          maxDownforce={6}
+          credit=""
           media="model"
-          modelSrc="https://storage.googleapis.com/webild/default/templates/racing-driver/sf26.glb"
-          productImageSrc="https://storage.googleapis.com/webild/default/templates/racing-driver/race-car-front-1600.webp"
-          productImageAlt="The SF-26 from the front"
+          modelSrc="beaker"
+          productImageSrc="photo://glass beaker with red chemical liquid"
+          productImageAlt="3D glass beaker with red liquid"
         />
       </div>
 
@@ -151,51 +142,52 @@ export default function HomePage() {
         <GalleryScatterRun
           items={[
             {
-              title: "Paddock",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/paddock-walk-1600.webp",
-              imageAlt: "Lewis Hamilton walking through the paddock"
+              title: "Weighing and moisture",
+              imageSrc: "photo://analytical balance laboratory scale sample weighing",
+              imageAlt: "Weighing and moisture testing"
             },
             {
-              title: "Gala night",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/gala-tuxedo-1600.webp",
-              imageAlt: "Lewis Hamilton in a tuxedo"
+              title: "pH and conductivity",
+              imageSrc: "photo://pH meter and conductivity probe testing liquid solution",
+              imageAlt: "pH and conductivity testing"
             },
             {
-              title: "Pit wall",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/pit-wall-race-suit-1600.webp",
-              imageAlt: "Lewis Hamilton on the pit wall in his Ferrari race suit"
+              title: "Titration",
+              imageSrc: "photo://chemist performing burette titration experiment in lab",
+              imageAlt: "Burette titration"
             },
             {
-              title: "Editorial",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/leather-coat-editorial-1600.webp",
-              imageAlt: "Lewis Hamilton in a leather coat"
+              title: "Acid digestion",
+              imageSrc: "photo://fume hood acid digestion of chemical samples",
+              imageAlt: "Acid digestion"
             },
             {
-              title: "Maranello",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/team-garage-1600.webp",
-              imageAlt: "Lewis Hamilton in the Ferrari garage"
+              title: "Heavy metals by ICP-OES",
+              imageSrc: "photo://ICP-OES spectrometer instrument in chemical laboratory",
+              imageAlt: "Heavy metals analysis by ICP-OES"
             },
             {
-              title: "Training",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/training-session-1600.webp",
-              imageAlt: "Lewis Hamilton training"
+              title: "Stability at 40 C and 75% RH",
+              imageSrc: "photo://stability chamber temperature humidity testing sample bottles",
+              imageAlt: "Stability chamber testing"
             }
           ]}
           quote={[
-            "Still I rise.",
-            "Every season, every race,",
-            "a little further."
+            "Test it. Trust it.",
+            "Every sample, every batch,",
+            "a clear answer."
           ]}
           quoteAccents={[
-            "rise",
-            "season",
-            "further"
+            "Trust",
+            "sample",
+            "answer"
           ]}
-          label="Off track"
+          label="THE BENCH"
           title="More from"
-          titleAccent="Lewis"
+          titleAccent="Wasi"
+          description="Our applied research focuses on practical chemistry innovations: nitrogen fertiliser from blood, heavy metals screening in turmeric, EDTA chelates formulation, and adjuvants for flower farms in Naivasha."
           primaryButton={{
-            text: "View off track",
+            text: "Our research",
             href: "#social"
           }}
         />
@@ -203,44 +195,33 @@ export default function HomePage() {
 
       <div id="social-proof" data-webild-section="SocialProofBrushMarquee" data-webild-section-id="SocialProofBrushMarquee-1" data-section="social-proof">
         <SocialProofBrushMarquee
-          brush="Collabs"
-          title="Partners"
-          titleAccent="&campaigns"
-          description="Lewis works with partners who share his drive for performance, craft and change, on the track and far beyond it."
+          brush="Sectors"
+          title="SECTORS WE"
+          titleAccent="SERVE"
+          description="Providing high-precision chemistry testing, quality assurance, and compliance services across key industries in East Africa."
           items={[
             {
-              name: "IWC",
-              note: "Schaffhausen",
+              name: "Agriculture",
               style: "spaced"
             },
             {
-              name: "Dior",
-              style: "serif"
-            },
-            {
-              name: "lululemon",
+              name: "Food and spices",
               style: "soft"
             },
             {
-              name: "Monster",
-              note: "Energy",
+              name: "Manufacturing",
               style: "condensed"
             },
             {
-              name: "Bell",
+              name: "Water",
               style: "pill"
             },
             {
-              name: "+44",
+              name: "Oil and gas",
               style: "wide"
             },
             {
-              name: "Almave",
-              style: "serif-caps"
-            },
-            {
-              name: "Mission",
-              note: "44",
+              name: "Public sector",
               style: "caps"
             }
           ]}
@@ -249,63 +230,59 @@ export default function HomePage() {
 
       <div id="social" data-webild-section="SocialFeedFan" data-webild-section-id="SocialFeedFan-1" data-section="social">
         <SocialFeedFan
-          badge="44"
-          title="What's up"
-          titleAccent="on socials"
+          badge="WCS"
+          title="Follow Wasi"
+          titleAccent="Chemistry"
           items={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/varsity-jacket-street-1600.webp",
-              imageAlt: "Street style in a varsity jacket",
+              imageSrc: "photo://chemist working in modern chemistry laboratory with glass flask",
+              imageAlt: "Chemist working with liquid sample",
+              href: "https://linkedin.com"
+            },
+            {
+              imageSrc: "photo://laboratory analytical testing instruments and sample bottles",
+              imageAlt: "Laboratory analytical testing instruments",
+              href: "https://linkedin.com"
+            },
+            {
+              imageSrc: "photo://chemist performing titration experiment in laboratory",
+              imageAlt: "Titration analysis",
               href: "https://instagram.com"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/neon-night-portrait-1600.webp",
-              imageAlt: "Night portrait under neon lights",
+              imageSrc: "photo://laboratory glassware with vibrant red liquid solutions",
+              imageAlt: "Laboratory glassware with red liquid",
               href: "https://instagram.com"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/paddock-smile-1600.webp",
-              imageAlt: "Smiling in the paddock",
-              href: "https://instagram.com"
+              imageSrc: "photo://fume hood chemical digestion of samples",
+              imageAlt: "Fume hood acid digestion",
+              href: "https://linkedin.com"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/cockpit-seat-1600.webp",
-              imageAlt: "In the cockpit of the Ferrari",
-              href: "https://instagram.com"
+              imageSrc: "photo://ICP-OES spectrometer instrument in chemical testing lab",
+              imageAlt: "Heavy metals testing instrument",
+              href: "https://whatsapp.com"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/bulldog-at-home-1600.webp",
-              imageAlt: "At home with his bulldog",
-              href: "https://instagram.com"
-            },
-            {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/podium-celebration-1600.webp",
-              imageAlt: "Celebrating on the podium",
-              href: "https://instagram.com"
-            },
-            {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/grid-walk-1600.webp",
-              imageAlt: "Walking onto the grid",
-              href: "https://instagram.com"
+              imageSrc: "photo://chemist inspecting sample bottle in laboratory",
+              imageAlt: "Chemist inspecting sample bottle",
+              href: "https://whatsapp.com"
             }
           ]}
-          description="Follow Lewis on social media"
+          description="Follow Wasi Chemistry on social media and messaging"
           links={[
+            {
+              text: "LinkedIn",
+              href: "https://linkedin.com"
+            },
             {
               text: "Instagram",
               href: "https://instagram.com"
             },
             {
-              text: "X",
-              href: "https://x.com"
-            },
-            {
-              text: "TikTok",
-              href: "https://tiktok.com"
-            },
-            {
-              text: "YouTube",
-              href: "https://youtube.com"
+              text: "WhatsApp",
+              href: "https://whatsapp.com"
             }
           ]}
         />

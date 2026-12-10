@@ -24,7 +24,6 @@ type FooterSignaturePanelProps = {
   className?: string;
 };
 
-const BUCKET = "https://storage.googleapis.com/webild/default/templates/racing-driver";
 const RISE = { type: "spring" as const, stiffness: 90, damping: 26 };
 
 const Column = ({ label, links, highlight, side, delay }: { label: string; links: Link[]; highlight?: Link; side: string; delay: number }) => {
@@ -54,38 +53,37 @@ const Column = ({ label, links, highlight, side, delay }: { label: string; links
 };
 
 export default function FooterSignaturePanel({
-  title = "Still I",
-  titleAccent = "rise.",
+  title = "TEST IT.",
+  titleAccent = "TRUST IT.",
   signaturePath = SIGNATURE_PATH,
-  imageSrc = `${BUCKET}/race-suit-helmet-cutout-1600.webp`,
-  imageAlt = "Driver in his race suit holding his helmet",
-  pagesLabel = "Pages",
+  imageSrc = "photo://3d glass laboratory flask with red liquid",
+  imageAlt = "3D glass laboratory flask holding red liquid",
+  pagesLabel = "Services",
   pages = [
-    { text: "Home", href: "#hero" },
-    { text: "On track", href: "#product" },
-    { text: "Off track", href: "#gallery" },
-    { text: "Calendar", href: "#metrics" },
+    { text: "Laboratory testing", href: "#product" },
+    { text: "Quality assurance", href: "#product" },
+    { text: "Regulatory compliance", href: "#product" },
+    { text: "Product development", href: "#product" },
+    { text: "Export & import support", href: "#product" },
+    { text: "Applied research", href: "#gallery" },
   ],
-  highlight = { text: "Store", href: "#footer" },
+  highlight = { text: "Send a sample", href: "#footer" },
   followLabel = "Follow on",
   socials = [
+    { text: "LinkedIn", href: "https://linkedin.com" },
     { text: "Instagram", href: "https://instagram.com" },
-    { text: "X", href: "https://x.com" },
-    { text: "TikTok", href: "https://tiktok.com" },
-    { text: "YouTube", href: "https://youtube.com" },
+    { text: "WhatsApp", href: "https://whatsapp.com" },
   ],
   marquee = [
-    { name: "IWC", note: "Schaffhausen", style: "spaced" },
-    { name: "Dior", style: "serif" },
-    { name: "lululemon", style: "soft" },
-    { name: "Monster", note: "Energy", style: "condensed" },
-    { name: "Bell", style: "pill" },
-    { name: "+44", style: "wide" },
-    { name: "Almave", style: "serif-caps" },
-    { name: "Mission", note: "44", style: "caps" },
+    { name: "Agriculture", style: "spaced" },
+    { name: "Food and spices", style: "soft" },
+    { name: "Manufacturing", style: "condensed" },
+    { name: "Water", style: "pill" },
+    { name: "Oil and gas", style: "wide" },
+    { name: "Public sector", style: "caps" },
   ],
-  primaryButton = { text: "Business enquiries", href: "mailto:business@example.com" },
-  legal = "© 2026 Lewis Hamilton. All rights reserved",
+  primaryButton = { text: "Send a sample", href: "" },
+  legal = "© 2026 Wasi Chemistry Solutions. All rights reserved",
   legalLinks = [
     { text: "Privacy policy", href: "#" },
     { text: "Terms", href: "#" },

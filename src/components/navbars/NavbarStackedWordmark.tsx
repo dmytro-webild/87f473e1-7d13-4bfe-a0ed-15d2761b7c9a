@@ -20,8 +20,6 @@ type NavbarStackedWordmarkProps = {
   socials?: Link[];
 };
 
-const BUCKET = "https://storage.googleapis.com/webild/default/templates/racing-driver";
-
 const BagIcon = () => (
   <svg viewBox="0 0 16 16" aria-hidden="true" className="size-4 fill-none stroke-current [stroke-width:1.5]">
     <path d="M3 5.5h10l-.8 8.5H3.8L3 5.5Z M5.5 5.5V4a2.5 2.5 0 0 1 5 0v1.5" />
@@ -36,29 +34,28 @@ const Wordmark = ({ first, last }: { first: string; last: string }) => (
 );
 
 export default function NavbarStackedWordmark({
-  brandFirst = "Lewis",
-  brandLast = "Hamilton",
-  badge = "44",
-  badgeNote = "Scuderia Ferrari since 2025",
-  button = { text: "Store", href: "#footer" },
+  brandFirst = "WASI",
+  brandLast = "CHEMISTRY",
+  badge = "WCS",
+  badgeNote = "Nairobi Chemistry Lab",
+  button = { text: "Send a sample", href: "#footer" },
   links = [
     { text: "Home", href: "#hero" },
-    { text: "On track", href: "#product" },
-    { text: "Off track", href: "#gallery" },
-    { text: "Calendar", href: "#metrics" },
+    { text: "Our lab", href: "#product" },
+    { text: "Research", href: "#gallery" },
+    { text: "Testing intake", href: "#metrics" },
   ],
   images = [
-    { imageSrc: `${BUCKET}/helmet-portrait-1600.webp`, imageAlt: "Driver in his race helmet" },
-    { imageSrc: `${BUCKET}/driver-portrait-1600.webp`, imageAlt: "Driver portrait" },
-    { imageSrc: `${BUCKET}/race-car-front-1600.webp`, imageAlt: "The race car from the front" },
-    { imageSrc: `${BUCKET}/race-car-rear-1600.webp`, imageAlt: "The race car from behind" },
+    { imageSrc: "photo://chemist working with laboratory glassware and red liquid solution", imageAlt: "Chemist in lab" },
+    { imageSrc: "photo://analytical chemistry laboratory instruments", imageAlt: "Analytical instruments" },
+    { imageSrc: "photo://glass beaker with red chemical liquid", imageAlt: "Glass beaker sample" },
+    { imageSrc: "photo://fume hood acid digestion equipment in chemical lab", imageAlt: "Fume hood testing" },
   ],
-  note = "Business enquiries",
+  note = "Send a sample to Nairobi lab",
   socials = [
+    { text: "LinkedIn", href: "https://linkedin.com" },
     { text: "Instagram", href: "https://instagram.com" },
-    { text: "X", href: "https://x.com" },
-    { text: "YouTube", href: "https://youtube.com" },
-    { text: "TikTok", href: "https://tiktok.com" },
+    { text: "WhatsApp", href: "https://whatsapp.com" },
   ],
 }: NavbarStackedWordmarkProps) {
   const reduce = useReducedMotion();

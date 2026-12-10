@@ -15,8 +15,6 @@ type SocialFeedFanProps = {
   className?: string;
 };
 
-const BUCKET = "https://storage.googleapis.com/webild/default/templates/racing-driver";
-
 const Words = ({ text, delay, className = "" }: { text: string; delay: number; className?: string }) => {
   const reduce = useReducedMotion();
   return (
@@ -49,24 +47,23 @@ const FanCard = ({ item, offset, fan, narrow }: { item: Item; offset: number; fa
 };
 
 export default function SocialFeedFan({
-  badge = "44",
-  title = "What's up",
-  titleAccent = "on socials",
+  badge = "WCS",
+  title = "Follow Wasi",
+  titleAccent = "Chemistry",
   items = [
-    { imageSrc: `${BUCKET}/varsity-jacket-street-1600.webp`, imageAlt: "Street style in a varsity jacket", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/neon-night-portrait-1600.webp`, imageAlt: "Night portrait under neon lights", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/paddock-smile-1600.webp`, imageAlt: "Smiling in the paddock", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/cockpit-seat-1600.webp`, imageAlt: "In the cockpit of the race car", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/bulldog-at-home-1600.webp`, imageAlt: "At home with his bulldog", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/podium-celebration-1600.webp`, imageAlt: "Celebrating on the podium", href: "https://instagram.com" },
-    { imageSrc: `${BUCKET}/grid-walk-1600.webp`, imageAlt: "Walking onto the grid", href: "https://instagram.com" },
+    { imageSrc: "photo://chemist working in modern chemistry laboratory with glass flask", imageAlt: "Chemist working with liquid sample", href: "https://linkedin.com" },
+    { imageSrc: "photo://laboratory analytical testing instruments and sample bottles", imageAlt: "Laboratory analytical testing instruments", href: "https://linkedin.com" },
+    { imageSrc: "photo://chemist performing titration experiment in laboratory", imageAlt: "Titration analysis", href: "https://instagram.com" },
+    { imageSrc: "photo://laboratory glassware with vibrant red liquid solutions", imageAlt: "Laboratory glassware with red liquid", href: "https://instagram.com" },
+    { imageSrc: "photo://fume hood chemical digestion of samples", imageAlt: "Fume hood acid digestion", href: "https://linkedin.com" },
+    { imageSrc: "photo://ICP-OES spectrometer instrument in chemical testing lab", imageAlt: "Heavy metals testing instrument", href: "https://whatsapp.com" },
+    { imageSrc: "photo://chemist inspecting sample bottle in laboratory", imageAlt: "Chemist inspecting sample bottle", href: "https://whatsapp.com" },
   ],
-  description = "Follow Lewis on social media",
+  description = "Follow Wasi Chemistry on social media and messaging",
   links = [
+    { text: "LinkedIn", href: "https://linkedin.com" },
     { text: "Instagram", href: "https://instagram.com" },
-    { text: "X", href: "https://x.com" },
-    { text: "TikTok", href: "https://tiktok.com" },
-    { text: "YouTube", href: "https://youtube.com" },
+    { text: "WhatsApp", href: "https://whatsapp.com" },
   ],
   className = "",
 }: SocialFeedFanProps) {

@@ -7,12 +7,12 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground">
       <header data-webild-section="Header">
         <NavbarStackedWordmark
-          brandFirst="Lewis"
-          brandLast="Hamilton"
-          badge="44"
-          badgeNote="Scuderia Ferrari since 2025"
+          brandFirst="WASI"
+          brandLast="CHEMISTRY"
+          badge="WCS"
+          badgeNote="Nairobi Chemistry Lab"
           button={{
-            text: "Store",
+            text: "Send a sample",
             href: "#footer"
           }}
           links={[
@@ -21,53 +21,49 @@ export default function Layout() {
               href: "#hero"
             },
             {
-              text: "On track",
+              text: "Our lab",
               href: "#product"
             },
             {
-              text: "Off track",
+              text: "Research",
               href: "#gallery"
             },
             {
-              text: "Calendar",
+              text: "Testing intake",
               href: "#metrics"
             }
           ]}
           images={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/helmet-portrait-1600.webp",
-              imageAlt: "Lewis Hamilton in his helmet"
+              imageSrc: "photo://chemist working with laboratory glassware and red liquid solution",
+              imageAlt: "Chemist in lab"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/driver-portrait-1600.webp",
-              imageAlt: "Lewis Hamilton portrait"
+              imageSrc: "photo://analytical chemistry laboratory instruments",
+              imageAlt: "Analytical instruments"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/race-car-front-1600.webp",
-              imageAlt: "The SF-26 from the front"
+              imageSrc: "photo://glass beaker with red chemical liquid",
+              imageAlt: "Glass beaker sample"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/race-car-rear-1600.webp",
-              imageAlt: "The SF-26 from behind"
+              imageSrc: "photo://fume hood acid digestion equipment in chemical lab",
+              imageAlt: "Fume hood testing"
             }
           ]}
-          note="Business enquiries"
+          note="Send a sample to Nairobi lab"
           socials={[
+            {
+              text: "LinkedIn",
+              href: "https://linkedin.com"
+            },
             {
               text: "Instagram",
               href: "https://instagram.com"
             },
             {
-              text: "X",
-              href: "https://x.com"
-            },
-            {
-              text: "YouTube",
-              href: "https://youtube.com"
-            },
-            {
-              text: "TikTok",
-              href: "https://tiktok.com"
+              text: "WhatsApp",
+              href: "https://whatsapp.com"
             }
           ]}
         />
@@ -77,57 +73,61 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterSignaturePanel
-          title="Still I"
-          titleAccent="rise."
-          imageSrc="https://storage.googleapis.com/webild/default/templates/racing-driver/race-suit-helmet-cutout-1600.webp"
-          imageAlt="Lewis Hamilton in his race suit and helmet"
-          pagesLabel="Pages"
+          title="TEST IT."
+          titleAccent="TRUST IT."
+          imageSrc="photo://3d glass laboratory flask with red liquid"
+          imageAlt="3D glass laboratory flask holding red liquid"
+          pagesLabel="Services"
           pages={[
             {
-              text: "Home",
-              href: "#hero"
-            },
-            {
-              text: "On track",
+              text: "Laboratory testing",
               href: "#product"
             },
             {
-              text: "Off track",
-              href: "#gallery"
+              text: "Quality assurance",
+              href: "#product"
             },
             {
-              text: "Calendar",
-              href: "#metrics"
+              text: "Regulatory compliance",
+              href: "#product"
+            },
+            {
+              text: "Product development",
+              href: "#product"
+            },
+            {
+              text: "Export & import support",
+              href: "#product"
+            },
+            {
+              text: "Applied research",
+              href: "#gallery"
             }
           ]}
           highlight={{
-            text: "Store",
+            text: "Send a sample",
             href: "#footer"
           }}
           followLabel="Follow on"
           socials={[
             {
+              text: "LinkedIn",
+              href: "https://linkedin.com"
+            },
+            {
               text: "Instagram",
               href: "https://instagram.com"
             },
             {
-              text: "X",
-              href: "https://x.com"
-            },
-            {
-              text: "TikTok",
-              href: "https://tiktok.com"
-            },
-            {
-              text: "YouTube",
-              href: "https://youtube.com"
+              text: "WhatsApp",
+              href: "https://whatsapp.com"
             }
           ]}
           primaryButton={{
-            text: "Business enquiries",
-            href: "mailto:business@example.com"
+            text: "Send a sample",
+            href: ""
           }}
-          legal="© 2026 Lewis Hamilton. All rights reserved"
+          legal="© 2026 Wasi Chemistry Solutions. All rights reserved"
           legalLinks={[
             {
               text: "Privacy policy",
