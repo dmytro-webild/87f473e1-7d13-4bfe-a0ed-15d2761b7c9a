@@ -56,7 +56,7 @@ export default function SocialFeedFan({
     { imageSrc: "https://img.b2bpic.net/free-photo/view-laboratory-test-tube-samples_23-2151053786.jpg", imageAlt: "View of laboratory test tube samples", href: "https://instagram.com" },
     { imageSrc: "https://img.b2bpic.net/free-photo/lab-glassware-with-blue-red-liquid-arrangement_23-2149510726.jpg", imageAlt: "Lab glassware with blue and red liquid arrangement", href: "https://instagram.com" },
     { imageSrc: "https://img.b2bpic.net/free-photo/chemical-reaction-with-dry-ice-red-liquid-laboratory-jar_1308-189136.jpg", imageAlt: "Chemical reaction with dry ice and red liquid", href: "https://linkedin.com" },
-    { imageSrc: "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg", imageAlt: "World science day research composition", href: "https://whatsapp.com" },
+    { imageSrc: "https://img.b2bpic.net/free-photo/still-life-arrangement-test-tubes_23-2149132609.jpg", imageAlt: "Still life arrangement of test tubes", href: "https://whatsapp.com" },
     { imageSrc: "https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg", imageAlt: "Chemistry flasks row with colorful liquids", href: "https://whatsapp.com" },
   ],
   description = "Follow Wasi Chemistry on social media and messaging",
