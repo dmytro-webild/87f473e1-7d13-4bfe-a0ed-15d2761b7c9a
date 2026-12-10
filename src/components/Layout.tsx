@@ -35,20 +35,20 @@ export default function Layout() {
           ]}
           images={[
             {
-              imageSrc: "photo://chemist working with laboratory glassware and red liquid solution",
-              imageAlt: "Chemist in lab"
+              imageSrc: "https://img.b2bpic.net/free-photo/female-medical-scientific-researcher-woman-doctor-looking-test-tube-solution_273609-13623.jpg",
+              imageAlt: "A female medical or scientific researcher or woman doctor looking at a test tube of solution"
             },
             {
-              imageSrc: "photo://analytical chemistry laboratory instruments",
-              imageAlt: "Analytical instruments"
+              imageSrc: "https://img.b2bpic.net/free-photo/laboratory-supplies-medical-work_23-2149744705.jpg",
+              imageAlt: "Laboratory supplies for medical work"
             },
             {
-              imageSrc: "photo://glass beaker with red chemical liquid",
-              imageAlt: "Glass beaker sample"
+              imageSrc: "https://img.b2bpic.net/free-photo/chemical-reaction-with-dry-ice-red-liquid-laboratory-jar_1308-189136.jpg",
+              imageAlt: "Chemical Reaction with Dry Ice and Red Liquid in Laboratory Jar"
             },
             {
-              imageSrc: "photo://fume hood acid digestion equipment in chemical lab",
-              imageAlt: "Fume hood testing"
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/racing-driver/race-car-rear-1600.webp",
+              imageAlt: "fume hood acid digestion equipment in chemical lab"
             }
           ]}
           note="Send a sample to Nairobi lab"
@@ -75,8 +75,8 @@ export default function Layout() {
         <FooterSignaturePanel
           title="TEST IT."
           titleAccent="TRUST IT."
-          imageSrc="photo://3d glass laboratory flask with red liquid"
-          imageAlt="3D glass laboratory flask holding red liquid"
+          imageSrc="https://img.b2bpic.net/free-photo/chemistry-flasks-row-with-different-colored-dangerous-toxic-liquid-them_181624-2954.jpg"
+          imageAlt="Chemistry flasks in a row with different colored dangerous toxic liquid in them"
           pagesLabel="Services"
           pages={[
             {
