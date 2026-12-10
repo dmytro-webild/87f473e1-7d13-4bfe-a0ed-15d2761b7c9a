@@ -56,8 +56,8 @@ export default function FooterSignaturePanel({
   title = "TEST IT.",
   titleAccent = "TRUST IT.",
   signaturePath = SIGNATURE_PATH,
-  imageSrc = "photo://3d glass laboratory flask with red liquid",
-  imageAlt = "3D glass laboratory flask holding red liquid",
+  imageSrc = "https://img.b2bpic.net/free-photo/world-science-day-research-composition_23-2149112641.jpg",
+  imageAlt = "World science day research composition",
   pagesLabel = "Services",
   pages = [
     { text: "Laboratory testing", href: "#product" },
